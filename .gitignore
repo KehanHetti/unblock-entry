@@ -1,0 +1,20 @@
+# Hackathon materials: kept locally, never published
+references/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.next/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+
+# Written by the Next.js CLI, not part of the project
+AGENTS.md
+CLAUDE.md
