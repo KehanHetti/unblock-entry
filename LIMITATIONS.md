@@ -1,0 +1,25 @@
+# Limitations
+
+- No email is sent and no inbox is connected. Replies are pasted by hand, and "I sent it" records a reminder only because you say so.
+- Without `DATABASE_URL` everything is lost when the app stops.
+- The local model (`qwen3.5:4b`) passed 11 of 15 hard replies and can add urgency to an email that the register does not give. It can also get a dependency backwards or write "both items" about four. No check catches those. Read it before approving.
+- There is no sign-in. The dev and start scripts listen on this computer only.
+- The manager has to check any attachment. A claim of delivery is never enough.
+- AI output can be wrong. The checks compare facts, not tone or every claim. With free local models, emails that passed the checks still reversed what was holding up what, repeated internal register notes to the recipient, or mentioned an attachment that does not exist. See [EVALUATION.md](EVALUATION.md).
+- A delivery is accepted only when the quoted sentence can be matched to one item by its project and title words. Slang, nicknames and titles that share most of their words become a question. The match is by words, not meaning, so unusual phrasing can still get past it: read the quote and open the attachment. On an untouched set of casually worded claims it accepted 9 of 19 real deliveries, asked about the other 10, and let 3 of 22 wrong ones through.
+- The reply checks look for English words (attached, if, dropped). Unusual phrasing is turned into a question for the manager, or in a few cases gets past them.
+- Editing a draft so that a date sits on a different line from its item blocks approval, even if the sentence is correct.
+- The free Groq tier has per-minute limits. Writing many drafts at once can take a while or fail for some people; running it again writes only the missing ones.
+- Groq, or any server with an OpenAI-compatible interface, chosen by configuration. There is no automatic fallback to a second provider.
+- Demo mode is a classifier and fixed wording, not a language model, and keeps nothing after it stops.
+- The invented-deadline check looks for known patterns (weekdays, "within two days", numeric dates, threats). Unusual phrasing can get past it.
+- Automatic writing never replaces an email you edited. It is marked out of date until you press Regenerate, which replaces it.
+- Typing that has not been saved survives moving between screens, not a page reload.
+- Colours and fonts take their cues from Patry Group's public website at the entrant's direction. This is not a Patry product and uses no Patry logo or marketing.
+- Only `.xlsx` with the Register, Contacts and Settings sheets and the same column names.
+- The weekly summary and heads-up note are fixed wording, not AI. The exported workbook keeps the data, not the original file's formatting.
+- A very long email may be cut short by some mail apps when opened from the link. Use Copy email.
+- Built for desktop. Narrow screens scroll without breaking but were not designed for.
+- shadcn/ui is not used. Its component registry was not reachable while building, so the few components are written by hand with Tailwind and class-variance-authority.
+- `npm audit` reports advisories in `unzipper` and `uuid`, which come with ExcelJS. The unzipper one concerns extracting archives to disk; this app only reads an uploaded workbook into memory.
+- Not yet verified: a Neon database, and the current email prompt (`draft-6`) on Groq. Tests used local PostgreSQL 17.
