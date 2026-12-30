@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  /* Cool neutrals and navy. No warm whites anywhere. */
+  --color-paper: #f6f8fa;
+  --color-surface: #ffffff;
+  --color-ink: #142333;
+  --color-muted: #526273;
+  --color-line: #e3e8ee;
+  --color-field: #7b8a99;
+  --color-nav: #103b58;
+  --color-accent: #103b58;
+  --color-accent-strong: #0b2b41;
+  --color-accent-soft: #edf3f8;
+  --color-bright: #1d6fa5;
+  /* Gold marks the current place. It never carries text. */
+  --color-gold: #c6a344;
+  --color-track: #e3e8ee;
+  --color-mark: #d3e8f8;
+  --color-done: #f6f8fa;
+  --color-plain: #eef2f6;
+  --color-success: #16794b;
+  --color-success-soft: #e9f6ef;
+  --color-warn: #965600;
+  --color-warn-soft: #ffffff;
+  --color-urgent: #b42318;
+  --color-urgent-soft: #fdeeed;
+  /* 14px floor and 16px body: smaller text is lost in a compressed screen recording. */
+  --text-xs: 0.875rem;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --animate-flash: flash 1.4s ease-out;
+  --animate-rise: rise .22s var(--ease-out);
+  @keyframes flash { from { background-color: var(--color-mark); } to { background-color: transparent; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+/* In the base layer so a utility class on an element can still override these. */
+@layer base {
+body { background: var(--color-paper); color: var(--color-ink); font-size: 1rem; line-height: 1.5; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--color-bright); outline-offset: 2px; }
+h1 { font-size: 2rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; color: var(--color-ink); text-wrap: balance; }
+@media (max-width: 639px) { h1 { font-size: 1.5rem; } }
+h2 { font-size: 1.1875rem; line-height: 1.35; font-weight: 700; color: var(--color-ink); }
+h3 { font-size: 1rem; font-weight: 700; }
+button, summary { min-height: 24px; min-width: 24px; }
+button.underline { min-height: 32px; }
+input[type='checkbox'] { width: 24px; height: 24px; flex: none; accent-color: var(--color-accent); }
+::placeholder { color: var(--color-muted); opacity: 1; }
+/* Wide tables become stacked rows on a phone. */
+@media (max-width: 767px) {
+  table.stack thead { display: none; }
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: 100%; }
+  table.stack form { flex-wrap: wrap; }
+  table.stack tr { padding: 8px 0; border-bottom: 1px solid var(--color-line); }
+  table.stack td { display: block; border: 0; padding: 2px 0; }
+  table.stack td[data-label]::before { content: attr(data-label) ': '; color: var(--color-muted); }
+}
+::selection { background: var(--color-mark); }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+table.stack form { flex-wrap: wrap; }
+table { font-size: 1rem; }
+th { text-align: left; font-size: 0.875rem; font-weight: 600; color: var(--color-muted); padding: 8px 16px 8px 0; border-bottom: 1px solid var(--color-line); }
+td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--color-line); vertical-align: top; }
+input, select, textarea { background: var(--color-surface); border: 1px solid var(--color-field); border-radius: 8px; padding: 8px 12px; font: inherit; color: inherit; }
+dialog { margin: auto; border: 0; border-radius: 12px; padding: 0; width: min(640px, calc(100vw - 32px)); box-shadow: 0 20px 60px rgb(10 25 30 / .35); color: var(--color-ink); }
+dialog::backdrop { background: rgb(10 25 30 / .45); }
+dialog[open] { animation: var(--animate-rise); }
+}
+/* The navy ring disappears on navy, so navy surfaces get a gold one. */
+.bg-nav :focus-visible { outline-color: var(--color-gold); }
+main:focus { outline: none; }
+/* Reduced motion keeps the fade that shows something appeared and drops all movement. */
+@keyframes fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-property: color, background-color, border-color, opacity !important; }
+  dialog[open], .animate-rise { animation-name: fade !important; }
+}
+@media (pointer: coarse), (max-width: 767px) {
+  button, select, input:not([type='checkbox']), label:has(input[type='checkbox']), summary { min-height: 44px; }
+  button { min-width: 44px; }
+}
