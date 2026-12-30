@@ -1,0 +1,37 @@
+{
+  "today": "2026-09-16",
+  "items": [
+    {"id":"HVS-ST-041","contact":"Priyanka Raghunathan","project":"Calder Wharf Apartments","title":"Level 3 transfer slab calculations","due":"2026-09-18"},
+    {"id":"HVS-ST-047","contact":"Priyanka Raghunathan","project":"Calder Wharf Apartments","title":"Level 5 transfer slab calculations","due":"2026-09-25"},
+    {"id":"HVS-ST-052","contact":"Priyanka Raghunathan","project":"Ossory Road Depot","title":"Portal frame connection design","due":"2026-09-22"},
+    {"id":"HVS-ST-058","contact":"Priyanka Raghunathan","project":"Marlbeck Primary School","title":"Foundation general arrangement drawing","due":"2026-09-30"},
+
+    {"id":"KE/7731","contact":"Tobiah Lindqvist","project":"Marlbeck Primary School","title":"Ventilation strategy report","due":"2026-09-17"},
+    {"id":"KE/7744","contact":"Tobiah Lindqvist","project":"Marlbeck Primary School","title":"Plant room layout drawing","due":"2026-09-24"},
+    {"id":"KE/7802","contact":"Tobiah Lindqvist","project":"Saltings Health Hub","title":"Plant room layout drawing","due":"2026-09-28"},
+
+    {"id":"FRA-0093","contact":"Ngozi Abernathy","project":"Saltings Health Hub","title":"Fire strategy report","due":"2026-09-21"},
+    {"id":"FRA-0101","contact":"Ngozi Abernathy","project":"Calder Wharf Apartments","title":"Fire door schedule","due":"2026-09-18"},
+    {"id":"FRA-0108","contact":"Ngozi Abernathy","project":"Calder Wharf Apartments","title":"External wall fire assessment","due":"2026-10-02"},
+
+    {"id":"DL22.C.014","contact":"Matthijs Okonedo","project":"Ossory Road Depot","title":"Surface water drainage layout","due":"2026-09-18"},
+    {"id":"DL22.C.019","contact":"Matthijs Okonedo","project":"Ossory Road Depot","title":"Foul water drainage layout","due":"2026-09-23"},
+    {"id":"DL31.C.006","contact":"Matthijs Okonedo","project":"Pennyfold Lane Housing","title":"Section 278 highway drawings","due":"2026-10-05"},
+    {"id":"DL31.C.009","contact":"Matthijs Okonedo","project":"Pennyfold Lane Housing","title":"Flood risk addendum","due":"2026-09-25"},
+
+    {"id":"AC-R12","contact":"Selin Vasquez-Hartley","project":"Saltings Health Hub","title":"Acoustic design report","due":"2026-09-22"},
+    {"id":"AC-R15","contact":"Selin Vasquez-Hartley","project":"Marlbeck Primary School","title":"Acoustic design report","due":"2026-09-29"},
+
+    {"id":"QS-PF-208","contact":"Declan Mwangi-Frost","project":"Pennyfold Lane Housing","title":"Stage 4 cost plan","due":"2026-09-18"},
+    {"id":"QS-PF-211","contact":"Declan Mwangi-Frost","project":"Pennyfold Lane Housing","title":"Cash flow forecast","due":"2026-09-24"},
+    {"id":"QS-CW-117","contact":"Declan Mwangi-Frost","project":"Calder Wharf Apartments","title":"Variation account summary","due":"2026-09-30"},
+
+    {"id":"GEO.5521","contact":"Aurelie Brandvold","project":"Ossory Road Depot","title":"Ground investigation report","due":"2026-09-21"},
+    {"id":"GEO.5534","contact":"Aurelie Brandvold","project":"Ossory Road Depot","title":"Gas monitoring results","due":"2026-10-09"},
+    {"id":"GEO.5560","contact":"Aurelie Brandvold","project":"Pennyfold Lane Housing","title":"Remediation method statement","due":"2026-09-28"},
+
+    {"id":"LA-MB-03","contact":"Hamish Delacroix-Wu","project":"Marlbeck Primary School","title":"Planting plan","due":"2026-09-23"},
+    {"id":"LA-MB-04","contact":"Hamish Delacroix-Wu","project":"Marlbeck Primary School","title":"Hard landscaping details","due":"2026-09-25"},
+    {"id":"LA-SH-11","contact":"Hamish Delacroix-Wu","project":"Saltings Health Hub","title":"Planting plan","due":"2026-10-02"}
+  ]
+}

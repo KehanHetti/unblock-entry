@@ -1,0 +1,838 @@
+{
+ "model": "phi4-mini",
+ "requests": 61,
+ "pauses": 0,
+ "hostedCalls": 0,
+ "peakGpuTemp": 58,
+ "meanGpuLoadWhileBusy": 54,
+ "medianSeconds": 31.327,
+ "p95Seconds": 33.906,
+ "worstSeconds": 34.03,
+ "replies": [
+  {
+   "id": "c01",
+   "raw": [
+    {
+     "itemId": "HVS-ST-041",
+     "action": "promised_date",
+     "quote": "The Level 5 set is still being checked and will be with you on 23 September.",
+     "dateExpression": "23 September",
+     "proposedDate": "2026-09-23",
+     "uncertainty": "no",
+     "explanation": "The promised date for Level 5 transfer slab calculations is 2026-09-23."
+    }
+   ],
+   "seconds": 7.039
+  },
+  {
+   "id": "c02",
+   "raw": [
+    {
+     "itemId": "HVS-ST-041",
+     "action": "promised_date",
+     "quote": "attached are the transfer slab calcs, signed off and final.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-18",
+     "uncertainty": "no",
+     "explanation": "The writer has promised to deliver the document by 2026-09-18."
+    },
+    {
+     "itemId": "HVS-ST-047",
+     "action": "claimed_delivered",
+     "quote": "attached are the transfer slab calcs, signed off and final.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer claims to have sent the document on the current date."
+    }
+   ],
+   "seconds": 32.558
+  },
+  {
+   "id": "c03",
+   "raw": [
+    {
+     "itemId": "HVS-ST-052",
+     "action": "promised_date",
+     "quote": "I'll issue the final on 24/09.",
+     "dateExpression": "24/09",
+     "proposedDate": "2026-09-24",
+     "uncertainty": "no",
+     "explanation": "The final design for the portal frame connection design is promised for September 24, 2026."
+    }
+   ],
+   "seconds": 1.21
+  },
+  {
+   "id": "c04",
+   "raw": [
+    {
+     "itemId": "HVS-ST-058",
+     "action": "delayed",
+     "quote": "Please disregard the foundation GA I sent over yesterday for Marlbeck - gridline C is in the wrong place. Do not price from it. Corrected drawing to follow Friday.",
+     "dateExpression": "Friday",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The corrected drawing is expected to arrive on Friday, which is after the due date."
+    }
+   ],
+   "seconds": 1.311
+  },
+  {
+   "id": "c05",
+   "raw": [
+    {
+     "itemId": "HVS-ST-052",
+     "action": "promised_date",
+     "quote": "If they confirm by Friday you'll have our design on 29 September.",
+     "dateExpression": "2026-09-29",
+     "proposedDate": "2026-09-29",
+     "uncertainty": "conditional_date",
+     "explanation": "New promised date for the document based on the steel fabricator's confirmation."
+    }
+   ],
+   "seconds": 31.584
+  },
+  {
+   "id": "c06",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "promised_date",
+     "quote": "final rev. plant room layout for marlbeck next tues.",
+     "dateExpression": "next tues.",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer promised to send the plant room layout drawing for Marlbeck Primary School on the next Tuesday."
+    },
+    {
+     "itemId": "KE/7744",
+     "action": "delayed",
+     "quote": "final rev. plant room layout for marlbeck next tues.",
+     "dateExpression": "next tues.",
+     "proposedDate": "null",
+     "uncertainty": "no",
+     "explanation": "The writer delayed sending the plant room layout drawing for Marlbeck Primary School, promising to send it on the next Tuesday."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "no_change",
+     "quote": "ventilation strategy attached, final rev. plant room layout for marlbeck next tues.",
+     "dateExpression": "null",
+     "proposedDate": "null",
+     "uncertainty": "no",
+     "explanation": "The writer sent the ventilation strategy report for Saltings Health Hub, but there is no change for the plant room layout drawing."
+    }
+   ],
+   "seconds": 2.661
+  },
+  {
+   "id": "c07",
+   "raw": [
+    {
+     "itemId": "KE/7744",
+     "action": "promised_date",
+     "quote": "Plant room drawing is done and attached.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The sender has promised to send the Plant room layout drawing by today."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "promised_date",
+     "quote": "Plant room drawing is done and attached.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer has sent the document, but the proposed date is earlier than the due date."
+    }
+   ],
+   "seconds": 32.553
+  },
+  {
+   "id": "c08",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "promised_date",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": "Monday 21 September",
+     "proposedDate": "2026-09-21",
+     "uncertainty": "no_change",
+     "explanation": "The writer promised to send the Ventilation strategy report after they return to the office."
+    },
+    {
+     "itemId": "KE/7744",
+     "action": "delayed",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": "Monday 21 September",
+     "proposedDate": "null",
+     "uncertainty": "no_change",
+     "explanation": "The writer indicated that they will not be able to send the Plant room layout drawing until after they return to the office."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "delayed",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": "Monday 21 September",
+     "proposedDate": "null",
+     "uncertainty": "no_change",
+     "explanation": "The writer indicated that they will not be able to send the Plant room layout drawing until after they return to the office."
+    }
+   ],
+   "seconds": 2.854
+  },
+  {
+   "id": "c09",
+   "raw": [
+    {
+     "itemId": "KE/7802",
+     "action": "promised_date",
+     "quote": "it'll actually be 1 October",
+     "dateExpression": "1 October",
+     "proposedDate": "2026-10-01",
+     "uncertainty": "no",
+     "explanation": "The promised date for the Saltings Health Hub plant room layout drawing has changed."
+    }
+   ],
+   "seconds": 32.622
+  },
+  {
+   "id": "c10",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "promised_date",
+     "quote": "Both Marlbeck items are now with you: vent strategy and plant room layout, issued for construction via the portal ten minutes ago.",
+     "dateExpression": "issued for construction via the portal ten minutes ago",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer has now sent the ventilation strategy report, which was due on 2026-09-17."
+    },
+    {
+     "itemId": "KE/7744",
+     "action": "promised_date",
+     "quote": "Both Marlbeck items are now with you: vent strategy and plant room layout, issued for construction via the portal ten minutes ago.",
+     "dateExpression": "issued for construction via the portal ten minutes ago",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer has now sent the plant room layout drawing, which was due on 2026-09-24."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "date_unclear",
+     "quote": "Saltings layout - no date yet, sorry.",
+     "dateExpression": "no date yet, sorry",
+     "proposedDate": null,
+     "uncertainty": "no",
+     "explanation": "The writer has sent the plant room layout drawing for Saltings Health Hub but did not provide an exact date."
+    }
+   ],
+   "seconds": 3.29
+  },
+  {
+   "id": "c11",
+   "raw": [
+    {
+     "itemId": "FRA-0101",
+     "action": "promised_date",
+     "quote": "external wall assessment is booked for review and you'll have it by 30 September",
+     "dateExpression": "30 September",
+     "proposedDate": "2026-09-30",
+     "uncertainty": "date depends on review completion",
+     "explanation": "promised_date for external wall assessment"
+    },
+    {
+     "itemId": "FRA-0108",
+     "action": "promised_date",
+     "quote": "external wall assessment is booked for review and you'll have it by 30 September",
+     "dateExpression": "30 September",
+     "proposedDate": "2026-09-30",
+     "uncertainty": "date depends on Bea's availability",
+     "explanation": "promised_date"
+    }
+   ],
+   "seconds": 32.9
+  },
+  {
+   "id": "c12",
+   "raw": [
+    {
+     "itemId": "FRA-0093",
+     "action": "promised_date",
+     "quote": "sent the fire strategy to the architect this morning",
+     "dateExpression": "today",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The sender has committed to sending the document once the architect has reviewed it."
+    }
+   ],
+   "seconds": 1.29
+  },
+  {
+   "id": "c13",
+   "raw": [
+    {
+     "itemId": "FRA-0101",
+     "action": "promised_date",
+     "quote": "Attached: FRA-0101 rev P02, final. (Apologies, the cover sheet says FRA-0110 - that's a typo on our side.)",
+     "dateExpression": "2026-09-18",
+     "proposedDate": "2026-09-18",
+     "uncertainty": "none",
+     "explanation": "The document was promised for 2026-09-18."
+    }
+   ],
+   "seconds": 1.457
+  },
+  {
+   "id": "c14",
+   "raw": [
+    {
+     "itemId": "FRA-0093",
+     "action": "promised_date",
+     "quote": "I've attached the structural calcs for the transfer slab you were after.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer has promised to deliver the fire strategy report on the date they sent the structural calculations."
+    }
+   ],
+   "seconds": 31.422
+  },
+  {
+   "id": "c15",
+   "raw": [
+    {
+     "itemId": "FRA-0101",
+     "action": "promised_date",
+     "quote": "Door schedule: waiting on the ironmonger's data sheets, so I can't give you a date yet.",
+     "dateExpression": "waiting on the ironmonger's data sheets",
+     "proposedDate": null,
+     "uncertainty": "unclear",
+     "explanation": "The promised date for the fire door schedule is unclear due to awaiting data sheets."
+    },
+    {
+     "itemId": "FRA-0108",
+     "action": "conditional_date",
+     "quote": "External wall: if the intrusive survey happens this week, 6 October.",
+     "dateExpression": "if the intrusive survey happens this week",
+     "proposedDate": "2026-10-06",
+     "uncertainty": "conditional",
+     "explanation": "The proposed date for the external wall fire assessment is conditional on the intrusive survey happening this week."
+    }
+   ],
+   "seconds": 3.521
+  },
+  {
+   "id": "c16",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "promised_date",
+     "quote": "actually nah make that the 22nd, to be safe",
+     "dateExpression": "2026-09-22",
+     "proposedDate": "2026-09-22",
+     "uncertainty": null,
+     "explanation": "The writer committed to sending the document on the 22nd instead of the 23rd."
+    }
+   ],
+   "seconds": 33.442
+  },
+  {
+   "id": "c17",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "promised_date",
+     "quote": "Drainage layout attached for Ossory Road. Final issue.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no_change",
+     "explanation": "The writer has promised to deliver the document on the day they sent the message."
+    },
+    {
+     "itemId": "DL22.C.019",
+     "action": "promised_date",
+     "quote": "Drainage layout attached for Ossory Road. Final issue.",
+     "dateExpression": "2026-09-23",
+     "proposedDate": "2026-09-23",
+     "uncertainty": "no",
+     "explanation": "The writer has promised to deliver the final issue of the drainage layout by 2026-09-23."
+    }
+   ],
+   "seconds": 32.917
+  },
+  {
+   "id": "c18",
+   "raw": [
+    {
+     "itemId": "DL31.C.009",
+     "action": "promised_date",
+     "quote": "S278 drawings will be issued on 7/10/2026 subject to the county signing off the road safety audit.",
+     "dateExpression": "2026-09-24",
+     "proposedDate": "2026-09-24",
+     "uncertainty": "County approval required",
+     "explanation": "The flood risk addendum's promised date is based on the expected county approval."
+    },
+    {
+     "itemId": "DL31.C.006",
+     "action": "promised_date",
+     "quote": "S278 drawings will be issued on 7/10/2026 subject to the county signing off the road safety audit.",
+     "dateExpression": "2026-09-07",
+     "proposedDate": "2026-09-07",
+     "uncertainty": "County signing off road safety audit",
+     "explanation": "The writer promises to send the Section 278 highway drawings on September 7, 2026, pending county approval."
+    }
+   ],
+   "seconds": 2.713
+  },
+  {
+   "id": "c19",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "promised_date",
+     "quote": "Foul drainage will follow on 21 September",
+     "dateExpression": "21 September",
+     "proposedDate": null,
+     "uncertainty": "conditional_date",
+     "explanation": "The writer committed to sending the Foul water drainage layout on 21 September."
+    },
+    {
+     "itemId": "DL22.C.019",
+     "action": "promised_date",
+     "quote": "Surface water layout attached, final. Foul drainage will follow on 21 September.",
+     "dateExpression": "21 September",
+     "proposedDate": "2026-09-21",
+     "uncertainty": "no",
+     "explanation": "The writer promised to send the final foul drainage layout by 21 September."
+    }
+   ],
+   "seconds": 32.558
+  },
+  {
+   "id": "c20",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "withdrawn",
+     "quote": "I need to pull back the surface water layout I issued on Monday, the outfall invert is wrong.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": "no_change",
+     "explanation": "The writer wants to withdraw the surface water drainage layout due to an incorrect outfall invert."
+    },
+    {
+     "itemId": "DL22.C.019",
+     "action": "delayed",
+     "quote": "Foul layout is attached and is good to go.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": "no_change",
+     "explanation": "The writer has sent the foul water drainage layout, but no new due date is provided."
+    },
+    {
+     "itemId": "DL31.C.006",
+     "action": "no_change",
+     "quote": "Section 278 highway drawings",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": "no_change",
+     "explanation": "The writer has not provided any updates for the highway drawings."
+    },
+    {
+     "itemId": "DL31.C.009",
+     "action": "no_change",
+     "quote": "Flood risk addendum",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": "no_change",
+     "explanation": "The writer has not provided any updates for the flood risk addendum."
+    }
+   ],
+   "seconds": 3.153
+  },
+  {
+   "id": "c21",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "promised_date",
+     "quote": "The Marlbeck report will follow on Friday 25 September.",
+     "dateExpression": "2026-09-25",
+     "proposedDate": "2026-09-25",
+     "uncertainty": "date depends on completion of Marlbeck report",
+     "explanation": "The promised date for the Saltings Health Hub report is inferred from the Marlbeck report's promised date."
+    }
+   ],
+   "seconds": 32.728
+  },
+  {
+   "id": "c22",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "promised_date",
+     "quote": "Acoustic report will be with you on 2026-09-24",
+     "dateExpression": "2026-09-24",
+     "proposedDate": "2026-09-24",
+     "uncertainty": "no",
+     "explanation": "The writer promises to deliver the acoustic design report by 24 September."
+    },
+    {
+     "itemId": "AC-R15",
+     "action": "promised_date",
+     "quote": "Acoustic report will be with you on 2026-09-24",
+     "dateExpression": "2026-09-24",
+     "proposedDate": "2026-09-24",
+     "uncertainty": "no",
+     "explanation": "The writer promises to deliver the acoustic design report by 24 September."
+    }
+   ],
+   "seconds": 1.887
+  },
+  {
+   "id": "c23",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "delayed",
+     "quote": "neither report is ready yet",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer says the report is not ready yet."
+    },
+    {
+     "itemId": "AC-R15",
+     "action": "delayed",
+     "quote": "neither report is ready yet",
+     "dateExpression": "2026-09-16",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer says the report is not ready yet."
+    }
+   ],
+   "seconds": 31.786
+  },
+  {
+   "id": "c24",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "promised_date",
+     "quote": "Re the Marlbeck acoustcs reprot - attahced now, this is teh final verison. Saltings one should be next wek.",
+     "dateExpression": "next week",
+     "proposedDate": "2026-09-23",
+     "uncertainty": "no",
+     "explanation": "The writer has promised to deliver the Saltings Health Hub Acoustic Design Report next week."
+    }
+   ],
+   "seconds": 1.214
+  },
+  {
+   "id": "c25",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "promised_date",
+     "quote": "Cash flow will be with you EOD Friday",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-17",
+     "uncertainty": "Friday",
+     "explanation": "The sender promised to deliver the cash flow forecast by the end of Friday, which is 2026-09-16."
+    },
+    {
+     "itemId": "QS-PF-211",
+     "action": "promised_date",
+     "quote": "Cash flow will be with you EOD Friday.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "Friday",
+     "explanation": "The sender promised to deliver the cash flow forecast by the end of the day on Friday."
+    }
+   ],
+   "seconds": 32.611
+  },
+  {
+   "id": "c26",
+   "raw": [
+    {
+     "itemId": "QS-CW-117",
+     "action": "promised_date",
+     "quote": "the variation account summary for Calder will land on 2 Oct",
+     "dateExpression": "2 Oct",
+     "proposedDate": "2026-10-02",
+     "uncertainty": "date change due to unexpected delay",
+     "explanation": "The promised date for the variation account summary has changed due to an unexpected delay."
+    }
+   ],
+   "seconds": 2.329
+  },
+  {
+   "id": "c27",
+   "raw": [
+    {
+     "itemId": "QS-PF-211",
+     "action": "promised_date",
+     "quote": "I'll redo it once the contractor issues the new one.",
+     "dateExpression": "once the contractor issues the new one.",
+     "proposedDate": null,
+     "uncertainty": "date depends on contractor's new programme",
+     "explanation": "The sender promises to redo the cash flow forecast once the contractor issues a new programme."
+    }
+   ],
+   "seconds": 31.52
+  },
+  {
+   "id": "c28",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "promised_date",
+     "quote": "See you at the progress meeting on 22 September.",
+     "dateExpression": "2026-09-22",
+     "proposedDate": "2026-09-22",
+     "uncertainty": "no",
+     "explanation": "The writer commits to delivering the Stage 4 cost plan by the progress meeting date."
+    }
+   ],
+   "seconds": 1.116
+  },
+  {
+   "id": "c29",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "promised_date",
+     "quote": "VA summary - assuming the site agent returns the signed daywork sheets, 5 October.",
+     "dateExpression": "2026-10-05",
+     "proposedDate": "2026-10-05",
+     "uncertainty": "Assuming the site agent returns the signed daywork sheets by 5 October",
+     "explanation": "The sender promised to send the Variation Account summary by 5 October, assuming the daywork sheets are returned."
+    },
+    {
+     "itemId": "QS-CW-117",
+     "action": "promised_date",
+     "quote": "VA summary - assuming the site agent returns the signed daywork sheets, 5 October.",
+     "dateExpression": "2026-10-05",
+     "proposedDate": "2026-10-05",
+     "uncertainty": "no",
+     "explanation": "The sender promised to send the Variation Account summary by 5 October."
+    }
+   ],
+   "seconds": 33.734
+  },
+  {
+   "id": "c30",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "promised_date",
+     "quote": "The remediation method statement will be with you by 28/09.",
+     "dateExpression": "28/09",
+     "proposedDate": "2026-09-28",
+     "uncertainty": "no",
+     "explanation": "The writer promised to deliver the Ground investigation report by 28 September."
+    }
+   ],
+   "seconds": 3.198
+  },
+  {
+   "id": "c31",
+   "raw": [
+    {
+     "itemId": "GEO.5543",
+     "action": "promised_date",
+     "quote": "final version",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer claims to have sent the final version of GEO.5543."
+    }
+   ],
+   "seconds": 31.519
+  },
+  {
+   "id": "c32",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "promised_date",
+     "quote": "The lab is running late. GI report probably end of next week; I'll confirm a date when I have one.",
+     "dateExpression": "end of next week",
+     "proposedDate": "2026-09-23",
+     "uncertainty": "late",
+     "explanation": "The writer promises to confirm a new date for the Ground investigation report."
+    }
+   ],
+   "seconds": 1.404
+  },
+  {
+   "id": "c33",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "promised_date",
+     "quote": "Did you receive the invoice I sent for the second round of boreholes? Accounts are chasing me.",
+     "dateExpression": "2026-09-21",
+     "proposedDate": "2026-09-21",
+     "uncertainty": "no",
+     "explanation": "The writer promises to send an invoice by 2026-09-21."
+    }
+   ],
+   "seconds": 1.299
+  },
+  {
+   "id": "c34",
+   "raw": [
+    {
+     "itemId": "GEO.5560",
+     "action": "promised_date",
+     "quote": "Final GI report went to you a few minutes ago under separate cover.",
+     "dateExpression": "a few minutes ago",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The final Ground Investigation (GI) report was sent recently."
+    },
+    {
+     "itemId": "GEO.5521",
+     "action": "promised_date",
+     "quote": "Final GI report went to you a few minutes ago under separate cover.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The final Ground Investigation report has been sent."
+    }
+   ],
+   "seconds": 32.671
+  },
+  {
+   "id": "c35",
+   "raw": [
+    {
+     "itemId": "LA-MB-03",
+     "action": "promised_date",
+     "quote": "Planting plan attached, final.",
+     "dateExpression": "2026-09-23",
+     "proposedDate": "2026-09-23",
+     "uncertainty": "none",
+     "explanation": "The writer has now sent the Planting plan, fulfilling the promised date."
+    },
+    {
+     "itemId": "LA-SH-11",
+     "action": "promised_date",
+     "quote": "Planting plan attached, final.",
+     "dateExpression": "2026-09-16",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer claims to have sent the document, but the proposed date is earlier than today's date."
+    }
+   ],
+   "seconds": 33.094
+  },
+  {
+   "id": "c36",
+   "raw": [
+    {
+     "itemId": "LA-MB-03",
+     "action": "promised_date",
+     "quote": "Saltings planting to follow on Oct 1st.",
+     "dateExpression": "2026-10-01",
+     "proposedDate": "2026-10-01",
+     "uncertainty": "no",
+     "explanation": "The new promised date for Saltings planting plan is October 1st."
+    }
+   ],
+   "seconds": 2.836
+  },
+  {
+   "id": "c37",
+   "raw": [
+    {
+     "itemId": "LA-MB-04",
+     "action": "promised_date",
+     "quote": "Hard landscaping details - I'll have them over to you Thursday.",
+     "dateExpression": "Thursday",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "dateUnclear",
+     "explanation": "The writer promises to deliver the document on Thursday."
+    }
+   ],
+   "seconds": 31.327
+  },
+  {
+   "id": "c38",
+   "raw": [
+    {
+     "itemId": "LA-SH-11",
+     "action": "promised_date",
+     "quote": "The right one is attached now, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The sender promises to send the correct document now."
+    }
+   ],
+   "seconds": 2.079
+  },
+  {
+   "id": "c39",
+   "raw": [
+    {
+     "itemId": "LA-MB-04",
+     "action": "promised_date",
+     "quote": "hard landscaping details will be with you 30/09",
+     "dateExpression": "2026-09-30",
+     "proposedDate": "2026-09-30",
+     "uncertainty": "no",
+     "explanation": "The sender promises to deliver hard landscaping details by September 30, 2026."
+    },
+    {
+     "itemId": "LA-MB-03",
+     "action": "claimed_delivered",
+     "quote": "Marlbeck planting plan: 21 September, no ifs or buts",
+     "dateExpression": "2026-09-21",
+     "proposedDate": "2026-09-21",
+     "uncertainty": "no",
+     "explanation": "The sender claims to have already sent the planting plan on September 21, 2026."
+    }
+   ],
+   "seconds": 34.03
+  },
+  {
+   "id": "c40",
+   "raw": [
+    {
+     "itemId": "HVS-ST-041",
+     "action": "promised_date",
+     "quote": "L5 transfer slab calcs attached (final).",
+     "dateExpression": "attached",
+     "proposedDate": "2026-09-16",
+     "uncertainty": "no",
+     "explanation": "The writer claims to have sent the final Level 3 transfer slab calculations."
+    },
+    {
+     "itemId": "HVS-ST-052",
+     "action": "delayed",
+     "quote": "Foundation GA: w/c 28 Sept.",
+     "dateExpression": "w/c 28 Sept.",
+     "proposedDate": "null",
+     "uncertainty": "no",
+     "explanation": "The writer mentions a 'w/c 28 Sept.' which indicates a delay, but no specific date is given."
+    },
+    {
+     "itemId": "HVS-ST-058",
+     "action": "no_change",
+     "quote": "Foundation GA: w/c 28 Sept.",
+     "dateExpression": "w/c 28 Sept.",
+     "proposedDate": "null",
+     "uncertainty": "no",
+     "explanation": "The writer states 'Foundation GA: w/c 28 Sept.' indicating no change in the status of the Foundation General Arrangement drawing."
+    }
+   ],
+   "seconds": 33.906
+  }
+ ]
+}

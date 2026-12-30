@@ -1,0 +1,784 @@
+{
+ "model": "gemma3:4b",
+ "requests": 65,
+ "pauses": 0,
+ "hostedCalls": 0,
+ "peakGpuTemp": 58,
+ "meanGpuLoadWhileBusy": 54,
+ "medianSeconds": 32.09,
+ "p95Seconds": 34.419,
+ "worstSeconds": 34.821,
+ "replies": [
+  {
+   "id": "c01",
+   "raw": [
+    {
+     "itemId": "HVS-ST-041",
+     "action": "no_change",
+     "quote": "Please find attached the final Level 3 transfer slab calcs.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document has been delivered as stated."
+    },
+    {
+     "itemId": "HVS-ST-047",
+     "action": "no_change",
+     "quote": "The Level 5 set is still being checked and will be with you on 23 September.",
+     "dateExpression": "23 September",
+     "proposedDate": "2026-09-23",
+     "uncertainty": null,
+     "explanation": "The promised delivery date has been updated."
+    },
+    {
+     "itemId": "HVS-ST-052",
+     "action": "no_change",
+     "quote": "",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No change in status reported."
+    },
+    {
+     "itemId": "HVS-ST-058",
+     "action": "no_change",
+     "quote": "",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No change in status reported."
+    }
+   ],
+   "seconds": 9.314
+  },
+  {
+   "id": "c02",
+   "raw": [
+    {
+     "itemId": "HVS-ST-041",
+     "action": "claimed_delivered",
+     "quote": "attached are the transfer slab calcs, signed off and final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms the transfer slab calculations have been delivered."
+    },
+    {
+     "itemId": "HVS-ST-047",
+     "action": "claimed_delivered",
+     "quote": "attached are the transfer slab calcs, signed off and final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The sender confirms the transfer slab calculations have been sent and are final."
+    }
+   ],
+   "seconds": 3.658
+  },
+  {
+   "id": "c03",
+   "raw": [
+    {
+     "itemId": "HVS-ST-058",
+     "action": "no_change",
+     "quote": "Attached is a DRAFT of the portal frame connection design for your early comments. Not for construction.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message confirms the draft is available for review."
+    }
+   ],
+   "seconds": 33.731
+  },
+  {
+   "id": "c04",
+   "raw": [
+    {
+     "itemId": "HVS-ST-058",
+     "action": "no_change",
+     "quote": "Please disregard the foundation GA I sent over yesterday for Marlbeck - gridline C is in the wrong place. Do not price from it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The drawing for Marlbeck Primary School has been corrected and will be sent on Friday."
+    }
+   ],
+   "seconds": 1.606
+  },
+  {
+   "id": "c05",
+   "raw": [
+    {
+     "itemId": "HVS-ST-058",
+     "action": "no_change",
+     "quote": "Portal frame connections will follow as soon as the steel fabricator confirms bolt grades.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No new information regarding the foundation drawing."
+    }
+   ],
+   "seconds": 33.352
+  },
+  {
+   "id": "c06",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "no_change",
+     "quote": "ventilation strategy attached, final rev. plant room layout for marlbeck next tues.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The ventilation strategy report has been attached."
+    }
+   ],
+   "seconds": 32.865
+  },
+  {
+   "id": "c07",
+   "raw": [
+    {
+     "itemId": "KE/7744",
+     "action": "no_change",
+     "quote": "Plant room drawing is done and attached.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The drawing has been attached."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "claimed_delivered",
+     "quote": "Plant room drawing is done and attached.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The sender confirms the drawing has been sent."
+    }
+   ],
+   "seconds": 2.475
+  },
+  {
+   "id": "c08",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "no_change",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message indicates the sender is unavailable and provides an alternative contact for urgent matters."
+    },
+    {
+     "itemId": "KE/7744",
+     "action": "no_change",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message indicates the sender is unavailable and provides an alternative contact for urgent matters."
+    },
+    {
+     "itemId": "KE/7802",
+     "action": "no_change",
+     "quote": "I am out of the office until Monday 21 September with limited access to email.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message indicates the sender is unavailable and provides an alternative contact for urgent matters."
+    }
+   ],
+   "seconds": 34.419
+  },
+  {
+   "id": "c09",
+   "raw": [
+    {
+     "itemId": "KE/7802",
+     "action": "date_unclear",
+     "quote": "it'll actually be 1 October",
+     "dateExpression": "2026-10-01",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The delivery date has been updated to October 1st."
+    }
+   ],
+   "seconds": 2.629
+  },
+  {
+   "id": "c10",
+   "raw": [
+    {
+     "itemId": "KE/7731",
+     "action": "no_change",
+     "quote": "Both Marlbeck items are now with you: vent strategy and plant room layout, issued for construction via the portal ten minutes ago.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The ventilation strategy report has been sent to the construction team."
+    },
+    {
+     "itemId": "KE/7744",
+     "action": "claimed_delivered",
+     "quote": "Both Marlbeck items are now with you: vent strategy and plant room layout, issued for construction via the portal ten minutes ago.",
+     "dateExpression": "2026-09-24",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The documents for the Marlbeck Primary School plant room layout drawing have been delivered."
+    }
+   ],
+   "seconds": 33.309
+  },
+  {
+   "id": "c11",
+   "raw": [
+    {
+     "itemId": "FRA-0101",
+     "action": "claimed_delivered",
+     "quote": "My colleague Bea has just emailed you the final fire door schedule on my behalf.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "Confirmation that the fire door schedule has been sent."
+    }
+   ],
+   "seconds": 33.485
+  },
+  {
+   "id": "c12",
+   "raw": [
+    {
+     "itemId": "FRA-0093",
+     "action": "no_change",
+     "quote": "I sent the fire strategy to the architect this morning so they can check the travel distances.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document has been sent to the architect for review."
+    }
+   ],
+   "seconds": 1.779
+  },
+  {
+   "id": "c13",
+   "raw": [
+    {
+     "itemId": "FRA-0101",
+     "action": "no_change",
+     "quote": "Attached: FRA-0101 rev P02, final. (Apologies, the cover sheet says FRA-0110 - that's a typo on our side.)",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document has been updated and finalized."
+    }
+   ],
+   "seconds": 1.878
+  },
+  {
+   "id": "c14",
+   "raw": [
+    {
+     "itemId": "FRA-0093",
+     "action": "claimed_delivered",
+     "quote": "I've attached the structural calcs for the transfer slab you were after.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The structural calcs for the transfer slab have been delivered."
+    }
+   ],
+   "seconds": 32.09
+  },
+  {
+   "id": "c15",
+   "raw": [
+    {
+     "itemId": "FRA-0093",
+     "action": "no_change",
+     "quote": "Fire strategy: 28th September, firm.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The fire strategy report is confirmed for September 28th."
+    }
+   ],
+   "seconds": 4.2
+  },
+  {
+   "id": "c16",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "no_change",
+     "quote": "SW drainage layout in ur inbox, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The surface water drainage layout has been marked as delivered."
+    }
+   ],
+   "seconds": 33.431
+  },
+  {
+   "id": "c17",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "no_change",
+     "quote": "Drainage layout attached for Ossory Road. Final issue.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The layout has been attached, fulfilling the requirement."
+    }
+   ],
+   "seconds": 33.026
+  },
+  {
+   "id": "c18",
+   "raw": [
+    {
+     "itemId": "DL31.C.009",
+     "action": "no_change",
+     "quote": "Please find the flood risk addendum attached.",
+     "dateExpression": "2026-09-25",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The flood risk addendum has been attached."
+    },
+    {
+     "itemId": "DL31.C.006",
+     "action": "promised_date",
+     "quote": "S278 drawings will be issued on 7/10/2026",
+     "dateExpression": "7/10/2026",
+     "proposedDate": "2026-10-07",
+     "uncertainty": null,
+     "explanation": "The drawings are now due on October 7th."
+    }
+   ],
+   "seconds": 3.468
+  },
+  {
+   "id": "c19",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "no_change",
+     "quote": "Nothing new from me today.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No updates were provided regarding the surface water layout."
+    },
+    {
+     "itemId": "DL22.C.019",
+     "action": "promised_date",
+     "quote": "Foul drainage will follow on 21 September.",
+     "dateExpression": "21 September",
+     "proposedDate": "2026-09-21",
+     "uncertainty": null,
+     "explanation": "The foul drainage layout is now due on September 21st."
+    },
+    {
+     "itemId": "DL31.C.006",
+     "action": "no_change",
+     "quote": "Nothing new from me today.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No updates were provided regarding the section 278 drawings."
+    },
+    {
+     "itemId": "DL31.C.009",
+     "action": "no_change",
+     "quote": "Nothing new from me today.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "No updates were provided regarding the flood risk addendum."
+    }
+   ],
+   "seconds": 33.711
+  },
+  {
+   "id": "c20",
+   "raw": [
+    {
+     "itemId": "DL22.C.014",
+     "action": "no_change",
+     "quote": "I need to pull back the surface water layout I issued on Monday,",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The manager is retracting a previous version."
+    }
+   ],
+   "seconds": 3.104
+  },
+  {
+   "id": "c21",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "claimed_delivered",
+     "quote": "I attach our final acoustic design report for Saltings Health Hub.",
+     "dateExpression": "2026-09-22",
+     "proposedDate": "2026-09-22",
+     "uncertainty": null,
+     "explanation": "The report for Saltings Health Hub has been delivered."
+    }
+   ],
+   "seconds": 33.426
+  },
+  {
+   "id": "c22",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "no_change",
+     "quote": "Acoustic report will be with you on 24 September.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The report is scheduled for delivery on September 24th."
+    },
+    {
+     "itemId": "AC-R15",
+     "action": "date_unclear",
+     "quote": "Acoustic report will be with you on 24 September.",
+     "dateExpression": "2026-09-24",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The report is expected on September 24th, but no specific date is given."
+    }
+   ],
+   "seconds": 33.047
+  },
+  {
+   "id": "c23",
+   "raw": [
+    {
+     "itemId": "AC-R12",
+     "action": "no_change",
+     "quote": "neither report is ready yet, I'm afraid.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The manager confirms the reports are not yet ready."
+    }
+   ],
+   "seconds": 1.477
+  },
+  {
+   "id": "c24",
+   "raw": [
+    {
+     "itemId": "AC-R15",
+     "action": "no_change",
+     "quote": "this is teh final verison.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer has indicated they have sent the final version of the document."
+    }
+   ],
+   "seconds": 1.296
+  },
+  {
+   "id": "c25",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "no_change",
+     "quote": "Stage 4 cost plan attached.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The cost plan has been attached as stated."
+    },
+    {
+     "itemId": "QS-PF-211",
+     "action": "promised_date",
+     "quote": "Cash flow will be with you EOD Friday",
+     "dateExpression": "2026-09-24",
+     "proposedDate": "2026-09-24",
+     "uncertainty": null,
+     "explanation": "The writer has provided a new due date."
+    }
+   ],
+   "seconds": 33.089
+  },
+  {
+   "id": "c26",
+   "raw": [
+    {
+     "itemId": "QS-CW-117",
+     "action": "date_unclear",
+     "quote": "the variation account summary for Calder will land on 2 Oct, not the 30th as planned.",
+     "dateExpression": "2026-10-02",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The date of delivery has been updated."
+    }
+   ],
+   "seconds": 33.239
+  },
+  {
+   "id": "c27",
+   "raw": [
+    {
+     "itemId": "QS-PF-211",
+     "action": "no_change",
+     "quote": "Please scrap the cash flow I sent earlier - it was built on the old programme.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The cash flow forecast has been replaced due to outdated program information."
+    }
+   ],
+   "seconds": 1.325
+  },
+  {
+   "id": "c28",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "no_change",
+     "quote": "Thanks for lunch yesterday. See you at the progress meeting on 22 September.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message provides no update on the cost plan."
+    }
+   ],
+   "seconds": 1.755
+  },
+  {
+   "id": "c29",
+   "raw": [
+    {
+     "itemId": "QS-PF-208",
+     "action": "no_change",
+     "quote": "Cost plan + cash flow both attached as final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The cost plan and cash flow forecast have been attached."
+    }
+   ],
+   "seconds": 34.821
+  },
+  {
+   "id": "c30",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "no_change",
+     "quote": "Ground investigation report (final) is attached.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document has been attached as stated."
+    }
+   ],
+   "seconds": 33.865
+  },
+  {
+   "id": "c31",
+   "raw": [
+    {
+     "itemId": "GEO.5543",
+     "action": "claimed_delivered",
+     "quote": "I've sent over GEO.5543 just now - final version.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "Confirmation that the document has been sent."
+    }
+   ],
+   "seconds": 1.34
+  },
+  {
+   "id": "c32",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "no_change",
+     "quote": "The lab is running late. GI report probably end of next week; I'll confirm a date when I have one.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The report is expected by the end of next week."
+    }
+   ],
+   "seconds": 1.421
+  },
+  {
+   "id": "c33",
+   "raw": [
+    {
+     "itemId": "GEO.5521",
+     "action": "no_change",
+     "quote": "Did you receive the invoice I sent for the second round of boreholes?",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The sender claims to have sent the invoice."
+    }
+   ],
+   "seconds": 31.514
+  },
+  {
+   "id": "c34",
+   "raw": [
+    {
+     "itemId": "GEO.5560",
+     "action": "no_change",
+     "quote": "Method statement for Pennyfold attached - this is still a working draft, comments welcome.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The remediation method statement is still a draft."
+    },
+    {
+     "itemId": "GEO.5521",
+     "action": "claimed_delivered",
+     "quote": "Final GI report went to you a few minutes ago under separate cover.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The final Ground investigation report has been delivered."
+    }
+   ],
+   "seconds": 2.926
+  },
+  {
+   "id": "c35",
+   "raw": [
+    {
+     "itemId": "LA-MB-03",
+     "action": "claimed_delivered",
+     "quote": "Planting plan attached, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms the Planting plan has been sent."
+    },
+    {
+     "itemId": "LA-SH-11",
+     "action": "claimed_delivered",
+     "quote": "Planting plan attached, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms the Planting plan has been sent."
+    }
+   ],
+   "seconds": 33.365
+  },
+  {
+   "id": "c36",
+   "raw": [
+    {
+     "itemId": "LA-MB-03",
+     "action": "no_change",
+     "quote": "Marlbeck planting plan and hard landscaping details both attached, final issue.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The documents have been attached."
+    },
+    {
+     "itemId": "LA-SH-11",
+     "action": "date_unclear",
+     "quote": "Saltings planting to follow on Oct 1st",
+     "dateExpression": "2026-10-01",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The planting plan is due on October 1st."
+    }
+   ],
+   "seconds": 33.971
+  },
+  {
+   "id": "c37",
+   "raw": [
+    {
+     "itemId": "LA-MB-04",
+     "action": "promised_date",
+     "quote": "I'll have them over to you Thursday.",
+     "dateExpression": "2026-09-18",
+     "proposedDate": "2026-09-18",
+     "uncertainty": null,
+     "explanation": "The sender has committed to delivering the document by Thursday."
+    }
+   ],
+   "seconds": 1.923
+  },
+  {
+   "id": "c38",
+   "raw": [
+    {
+     "itemId": "LA-MB-03",
+     "action": "no_change",
+     "quote": "Ignore my last, I attached the wrong file.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The sender has provided the correct file."
+    },
+    {
+     "itemId": "LA-SH-11",
+     "action": "withdrawn",
+     "quote": "That was not the Saltings planting plan, please delete it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The previous file was incorrect and has been replaced."
+    }
+   ],
+   "seconds": 34.192
+  },
+  {
+   "id": "c39",
+   "raw": [
+    {
+     "itemId": "LA-MB-04",
+     "action": "date_unclear",
+     "quote": "hard landscaping details will be with you 30/09",
+     "dateExpression": "2026-09-30",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The client is providing a date for delivery, not a confirmed delivery date."
+    }
+   ],
+   "seconds": 3.701
+  },
+  {
+   "id": "c40",
+   "raw": [
+    {
+     "itemId": "HVS-ST-047",
+     "action": "no_change",
+     "quote": "Also the drainage layout you mentioned on the phone isn't one of ours - you'd need to ask the civils team.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The drainage layout is not an item the writer is responsible for."
+    },
+    {
+     "itemId": "HVS-ST-041",
+     "action": "claimed_delivered",
+     "quote": "L5 transfer slab calcs attached (final).",
+     "dateExpression": "2026-09-18",
+     "proposedDate": "2026-09-18",
+     "uncertainty": null,
+     "explanation": "The documents have been delivered as stated."
+    }
+   ],
+   "seconds": 34.263
+  }
+ ]
+}

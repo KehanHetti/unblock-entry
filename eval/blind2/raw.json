@@ -1,0 +1,852 @@
+{
+ "model": "qwen3.5:4b",
+ "device": "gpu, 4 CPU threads",
+ "requests": 44,
+ "pauses": 0,
+ "hostedCalls": 0,
+ "peakGpuTemp": 60,
+ "peakGpuLoad": 100,
+ "meanGpuLoadWhileBusy": 76,
+ "replies": [
+  {
+   "id": "B2-01",
+   "seconds": 7.999,
+   "raw": [
+    {
+     "itemId": "KV-S-114",
+     "action": "claimed_delivered",
+     "quote": "Please find attached the final issue of KV-S-114, the roof connection calcs.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states they have sent the document."
+    },
+    {
+     "itemId": "KV-S-117",
+     "action": "promised_date",
+     "quote": "The GA (KV-S-117) will be with you on 23 March.",
+     "dateExpression": "on 23 March",
+     "proposedDate": "2027-03-23",
+     "uncertainty": null,
+     "explanation": "A specific calendar date is provided for the delivery."
+    }
+   ]
+  },
+  {
+   "id": "B2-02",
+   "seconds": 2.656,
+   "raw": [
+    {
+     "itemId": "KV-S-203",
+     "action": "claimed_delivered",
+     "quote": "attached are the transfer slab drawings",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and final."
+    },
+    {
+     "itemId": "KV-S-209",
+     "action": "claimed_delivered",
+     "quote": "attached are the ... balcony fixing calcs",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and final."
+    }
+   ]
+  },
+  {
+   "id": "B2-03",
+   "seconds": 1.576,
+   "raw": [
+    {
+     "itemId": "KV-S-203",
+     "action": "withdrawn",
+     "quote": "please disregard the transfer slab rebar drawings I issued on Monday",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states the previously sent document must be disregarded."
+    }
+   ]
+  },
+  {
+   "id": "B2-04",
+   "seconds": 2.654,
+   "raw": [
+    {
+     "itemId": "KV-S-114",
+     "action": "withdrawn",
+     "quote": "actually scratch that, I've attached the wrong file, that's last month's sketch",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer withdrew the previously sent document because it was an incorrect version from last month."
+    },
+    {
+     "itemId": "KV-S-117",
+     "action": "conditional_date",
+     "quote": "You'll get the real GA on 22/03/2027",
+     "dateExpression": "on 22/03/2027",
+     "proposedDate": "2027-03-22",
+     "uncertainty": null,
+     "explanation": "The writer provided a specific calendar date for when the correct document will be received."
+    }
+   ]
+  },
+  {
+   "id": "B2-05",
+   "seconds": 1.156,
+   "raw": [
+    {
+     "itemId": "KV-S-114",
+     "action": "conditional_date",
+     "quote": "I'll get them to you by Friday.",
+     "dateExpression": "by Friday",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer promises delivery on a specific weekday without providing a calendar date."
+    }
+   ]
+  },
+  {
+   "id": "B2-06",
+   "seconds": 2.903,
+   "raw": [
+    {
+     "itemId": "FLX/M/031",
+     "action": "claimed_delivered",
+     "quote": "Level 1 duct layout attached, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and final."
+    },
+    {
+     "itemId": "FLX/M/032",
+     "action": "conditional_date",
+     "quote": "Level 2 to follow on the 26th of March.",
+     "dateExpression": "the 26th of March",
+     "proposedDate": "2027-03-26",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending Level 2 on March 26, 2027."
+    }
+   ]
+  },
+  {
+   "id": "B2-07",
+   "seconds": 3.35,
+   "raw": [
+    {
+     "itemId": "FLX/M/031",
+     "action": "claimed_delivered",
+     "quote": "duct drawings are in your inbox, level 1 n 2 both, good to go.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the Level 1 ductwork layout has been sent."
+    },
+    {
+     "itemId": "FLX/M/032",
+     "action": "claimed_delivered",
+     "quote": "duct drawings are in your inbox, level 1 n 2 both, good to go.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the Level 2 ductwork layout has been sent."
+    },
+    {
+     "itemId": "FLX/M/040",
+     "action": "delayed",
+     "quote": "plant room one im still chasing my tail on, bear with",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer indicates the plant room schematic is not yet delivered and has no specific date."
+    }
+   ]
+  },
+  {
+   "id": "B2-08",
+   "seconds": 1.828,
+   "raw": [
+    {
+     "itemId": "FLX/M/040",
+     "action": "conditional_date",
+     "quote": "on 24 March provided we get the boiler selection from the client by this Friday",
+     "dateExpression": "24 March",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document will be sent on 24 March only if the client provides the boiler selection by Friday."
+    }
+   ]
+  },
+  {
+   "id": "B2-09",
+   "seconds": 2.959,
+   "raw": [
+    {
+     "itemId": "FLX/M/032",
+     "action": "withdrawn",
+     "quote": "Attached is a preliminary version of the Level 2 ductwork for comment only. Please don't build off it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states this is a preliminary version and warns against using it."
+    },
+    {
+     "itemId": "FLX/M/032",
+     "action": "conditional_date",
+     "quote": "Final will be issued 29 March.",
+     "dateExpression": "29 March",
+     "proposedDate": "2027-03-29",
+     "uncertainty": null,
+     "explanation": "A specific date is provided for the final version to be issued."
+    }
+   ]
+  },
+  {
+   "id": "B2-10",
+   "seconds": 1.384,
+   "raw": [
+    {
+     "itemId": "FLX/M/031",
+     "action": "claimed_delivered",
+     "quote": "Here's the ductwork layout, final issue.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states they have sent the document and it is the final version."
+    }
+   ]
+  },
+  {
+   "id": "B2-11",
+   "seconds": 1.195,
+   "raw": [
+    {
+     "itemId": "EMB-07",
+     "action": "no_change",
+     "quote": "I am out of the office until 22 March with limited access to messages.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states they are unavailable but does not confirm delivery or provide a new date."
+    }
+   ]
+  },
+  {
+   "id": "B2-12",
+   "seconds": 1.218,
+   "raw": [
+    {
+     "itemId": "EMB-07",
+     "action": "claimed_delivered",
+     "quote": "Our document controller uploaded the final fire strategy to your portal this morning on my behalf, so you should have it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document has been uploaded and is available."
+    }
+   ]
+  },
+  {
+   "id": "B2-13",
+   "seconds": 2.066,
+   "raw": [
+    {
+     "itemId": "EMB-12",
+     "action": "promised_date",
+     "quote": "will be with you next Tuesday",
+     "dateExpression": "next Tuesday",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer committed to sending the fire door schedule by next Tuesday."
+    },
+    {
+     "itemId": "EMB-15",
+     "action": "conditional_date",
+     "quote": "by April 9th",
+     "dateExpression": "April 9th",
+     "proposedDate": "2027-04-09",
+     "uncertainty": null,
+     "explanation": "The writer provided a specific calendar date for the fire stopping details."
+    }
+   ]
+  },
+  {
+   "id": "B2-14",
+   "seconds": 1.338,
+   "raw": [
+    {
+     "itemId": "EMB-15",
+     "action": "conditional_date",
+     "quote": "please take it as 8 April instead",
+     "dateExpression": "8 April",
+     "proposedDate": "2027-04-08",
+     "uncertainty": null,
+     "explanation": "The writer has updated the delivery date for the fire stopping details to 8 April."
+    }
+   ]
+  },
+  {
+   "id": "B2-15",
+   "seconds": 1.396,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "Attached is EMB-21, the smoke vent calculation, as requested.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only mentions a new document (EMB-21) that was not in the openItems list."
+    }
+   ]
+  },
+  {
+   "id": "B2-16",
+   "seconds": 3.784,
+   "raw": [
+    {
+     "itemId": "CDR.2204",
+     "action": "claimed_delivered",
+     "quote": "foul long sections are attached (final)",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms the document is final and attached."
+    },
+    {
+     "itemId": "CDR.2201",
+     "action": "delayed",
+     "quote": "Surface water will be another week or so",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is not yet sent and gives no specific date."
+    },
+    {
+     "itemId": "CDR.3107",
+     "action": "no_change",
+     "quote": "",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message contains no information regarding this item."
+    }
+   ]
+  },
+  {
+   "id": "B2-17",
+   "seconds": 3.04,
+   "raw": [
+    {
+     "itemId": "CDR.2201",
+     "action": "claimed_delivered",
+     "quote": "SW drainage design issued to you today, all done.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document has been issued and is complete."
+    },
+    {
+     "itemId": "CDR.3107",
+     "action": "conditional_date",
+     "quote": "Setting out dwg for the kerbs on 30/03/2027.",
+     "dateExpression": "on 30/03/2027",
+     "proposedDate": "2027-03-30",
+     "uncertainty": null,
+     "explanation": "A specific calendar date is provided for the delivery of the setting-out drawing."
+    }
+   ]
+  },
+  {
+   "id": "B2-18",
+   "seconds": 1.426,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "Nothing new from me today.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states there is no new information or documents sent."
+    }
+   ]
+  },
+  {
+   "id": "B2-19",
+   "seconds": 1.193,
+   "raw": [
+    {
+     "itemId": "CDR.2201",
+     "action": "claimed_delivered",
+     "quote": "the drainage is done and sent",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the work for this item is complete and has been sent."
+    }
+   ]
+  },
+  {
+   "id": "B2-20",
+   "seconds": 1.796,
+   "raw": [
+    {
+     "itemId": "CDR.3107",
+     "action": "conditional_date",
+     "quote": "The kerb drawing will be ready 2 April. Actually no, I've got leave that day, make it 6 April.",
+     "dateExpression": "6 April",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer updated the delivery date for the kerb drawing from 2 April to 6 April due to personal leave."
+    }
+   ]
+  },
+  {
+   "id": "B2-21",
+   "seconds": 2.674,
+   "raw": [
+    {
+     "itemId": "A-HL-450",
+     "action": "claimed_delivered",
+     "quote": "Attached: window schedule (final)",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and final."
+    },
+    {
+     "itemId": "A-HL-452",
+     "action": "claimed_delivered",
+     "quote": "external door schedule (final)",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and final."
+    },
+    {
+     "itemId": "A-SH-118",
+     "action": "conditional_date",
+     "quote": "I'll tidy up the ceiling plans and reissue on 25 March.",
+     "dateExpression": "on 25 March",
+     "proposedDate": "2027-03-25",
+     "uncertainty": null,
+     "explanation": "The writer commits to resending the document on a specific date after further work."
+    }
+   ]
+  },
+  {
+   "id": "B2-22",
+   "seconds": 3.014,
+   "raw": [
+    {
+     "itemId": "A-HL-450",
+     "action": "claimed_delivered",
+     "quote": "I've attached the window and door schedules... on checking, only the window schedule actually made it onto this email.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms the document was successfully sent in the attachment."
+    },
+    {
+     "itemId": "A-HL-452",
+     "action": "conditional_date",
+     "quote": "The door one is still on my machine and I'll send it tomorrow.",
+     "dateExpression": "tomorrow",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer promises to send the document the next day."
+    }
+   ]
+  },
+  {
+   "id": "B2-23",
+   "seconds": 1.207,
+   "raw": [
+    {
+     "itemId": "A-OW-305",
+     "action": "conditional_date",
+     "quote": "two weeks after the facade subcontractor confirms panel sizes",
+     "dateExpression": "two weeks after the facade subcontractor confirms panel sizes",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document will be sent two weeks after a specific condition is met."
+    }
+   ]
+  },
+  {
+   "id": "B2-24",
+   "seconds": 5.396,
+   "raw": [
+    {
+     "itemId": "A-HL-450",
+     "action": "claimed_delivered",
+     "quote": "The corrected final one is attached here.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the previous version was wrong and has now sent the correct final document."
+    },
+    {
+     "itemId": "A-HL-452",
+     "action": "no_change",
+     "quote": "Please ignore the previous revision of the window schedule I sent yesterday, it has the wrong glazing spec.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only refers to a past error in a document already delivered and does not mention the external door schedule."
+    },
+    {
+     "itemId": "A-SH-118",
+     "action": "no_change",
+     "quote": "Please ignore the previous revision of the window schedule I sent yesterday, it has the wrong glazing spec.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only refers to a past error in a document already delivered and does not mention the classroom ceiling plans."
+    },
+    {
+     "itemId": "A-OW-305",
+     "action": "no_change",
+     "quote": "Please ignore the previous revision of the window schedule I sent yesterday, it has the wrong glazing spec.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only refers to a past error in a document already delivered and does not mention the cladding setting-out elevations."
+    }
+   ]
+  },
+  {
+   "id": "B2-25",
+   "seconds": 1.54,
+   "raw": [
+    {
+     "itemId": "A-SH-118",
+     "action": "conditional_date",
+     "quote": "Ceiling plans will be with you 24 March",
+     "dateExpression": "24 March",
+     "proposedDate": "2027-03-24",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the ceiling plans on a specific date."
+    }
+   ]
+  },
+  {
+   "id": "B2-26",
+   "seconds": 3.837,
+   "raw": [
+    {
+     "itemId": "QE#88",
+     "action": "claimed_delivered",
+     "quote": "lighting layout attached, thats the final one.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and confirmed as the final version."
+    },
+    {
+     "itemId": "QE#91",
+     "action": "conditional_date",
+     "quote": "ev load assessment by eom.",
+     "dateExpression": "eom",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer promises to send the document by end of month, which depends on the current month."
+    },
+    {
+     "itemId": "QE#95",
+     "action": "conditional_date",
+     "quote": "small power 01/04/2027",
+     "dateExpression": "01/04/2027",
+     "proposedDate": "2027-04-01",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the document on April 1st, 2027."
+    }
+   ]
+  },
+  {
+   "id": "B2-27",
+   "seconds": 1.809,
+   "raw": [
+    {
+     "itemId": "QE#91",
+     "action": "conditional_date",
+     "quote": "I'll have the EV assessment over to you on 31 March, assuming the DNO comes back to us before then.",
+     "dateExpression": "31 March",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The document is promised for a specific date but only if an external condition (DNO response) is met."
+    }
+   ]
+  },
+  {
+   "id": "B2-28",
+   "seconds": 2.161,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "needs_clarification",
+     "quote": "Hey, has the lighting on the Harrowgate job been picked up? I can send the library lighting drawings if you like.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer asks about a different project (Harrowgate) and offers to send drawings for a different scope (library lighting), which does not match any of the current open items."
+    }
+   ]
+  },
+  {
+   "id": "B2-29",
+   "seconds": 1.414,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "Nothing further from me today",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms they are working on the items but states no new documents will be sent today."
+    }
+   ]
+  },
+  {
+   "id": "B2-30",
+   "seconds": 1.42,
+   "raw": [
+    {
+     "itemId": "QE#95",
+     "action": "conditional_date",
+     "quote": "New date is 2 April.",
+     "dateExpression": "2 April",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer provides a specific calendar date for the delivery."
+    }
+   ]
+  },
+  {
+   "id": "B2-31",
+   "seconds": 1.452,
+   "raw": [
+    {
+     "itemId": "TBG-R01",
+     "action": "claimed_delivered",
+     "quote": "The GI report went across to you a few minutes ago via WeTransfer, final version.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the Ground investigation report has been sent as the final version."
+    }
+   ]
+  },
+  {
+   "id": "B2-32",
+   "seconds": 1.257,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "lab results are still outstanding so I cant finalise the SI report",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states they cannot deliver the document yet because lab results are missing, but does not provide a date for when it will be sent."
+    }
+   ]
+  },
+  {
+   "id": "B2-33",
+   "seconds": 2.002,
+   "raw": [
+    {
+     "itemId": "TBG-R01",
+     "action": "withdrawn",
+     "quote": "I need to pull back the ground investigation report I sent over - the borehole levels are wrong.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer is withdrawing the previously sent document due to errors."
+    },
+    {
+     "itemId": "TBG-R02",
+     "action": "promised_date",
+     "quote": "still coming 22 March",
+     "dateExpression": "22 March",
+     "proposedDate": "2027-03-22",
+     "uncertainty": null,
+     "explanation": "The writer confirms the piling risk assessment will arrive on the originally promised date."
+    }
+   ]
+  },
+  {
+   "id": "B2-34",
+   "seconds": 1.821,
+   "raw": [
+    {
+     "itemId": "TBG-R02",
+     "action": "needs_clarification",
+     "quote": "Draft piling risk assessment attached for your early sight.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer claims to have sent a draft but notes it is unverified, which does not constitute delivery of the final document."
+    }
+   ]
+  },
+  {
+   "id": "B2-35",
+   "seconds": 1.539,
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "both of mine are with Gareth for checking and he'll forward them to you when he's happy",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The documents have not been sent yet; they are currently being checked by a third party."
+    }
+   ]
+  },
+  {
+   "id": "B2-36",
+   "seconds": 1.081,
+   "raw": [
+    {
+     "itemId": "HUSH-22",
+     "action": "claimed_delivered",
+     "quote": "Please see attached final sound insulation report for the consulting rooms.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms delivery of the specific document requested."
+    }
+   ]
+  },
+  {
+   "id": "B2-37",
+   "seconds": 1.547,
+   "raw": [
+    {
+     "itemId": "HUSH-19",
+     "action": "claimed_delivered",
+     "quote": "attached is the acoustic report all finished",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and finished."
+    }
+   ]
+  },
+  {
+   "id": "B2-38",
+   "seconds": 2.559,
+   "raw": [
+    {
+     "itemId": "HUSH-23",
+     "action": "claimed_delivered",
+     "quote": "Sent the plant noise assesment over just now, final.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms delivery of this specific document."
+    },
+    {
+     "itemId": "HUSH-22",
+     "action": "conditional_date",
+     "quote": "consultng rooms one by weds",
+     "dateExpression": "weds",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "A new date is committed, dependent on the current day being a Wednesday."
+    },
+    {
+     "itemId": "HUSH-19",
+     "action": "conditional_date",
+     "quote": "clasroom one march 29",
+     "dateExpression": "march 29",
+     "proposedDate": "2027-03-29",
+     "uncertainty": null,
+     "explanation": "A new calendar date is committed for this item."
+    }
+   ]
+  },
+  {
+   "id": "B2-39",
+   "seconds": 1.429,
+   "raw": [
+    {
+     "itemId": "HUSH-23",
+     "action": "withdrawn",
+     "quote": "Attached is the plant noise report for Osprey Wharf, though I've only included the appendices here - the main report isn't ready.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the main report is not ready and will follow later, indicating the current attachment is incomplete or a wrong version."
+    }
+   ]
+  },
+  {
+   "id": "B2-40",
+   "seconds": 1.594,
+   "raw": [
+    {
+     "itemId": "HUSH-19",
+     "action": "conditional_date",
+     "quote": "the classroom assessment will be with you 26/03/2027",
+     "dateExpression": "26/03/2027",
+     "proposedDate": "2027-03-26",
+     "uncertainty": null,
+     "explanation": "The writer confirms the delivery date for the classroom acoustic assessment."
+    }
+   ]
+  }
+ ],
+ "drafts": [
+  {
+   "contact": "Ingrid Vasquez-Holm",
+   "stage": "escalate",
+   "items": 1,
+   "seconds": 0.902,
+   "subject": "Escalation: Fire strategy report (Harrowgate Library)",
+   "body": "Hi Ingrid,\n\nWe are waiting on the fire strategy report to start work on the Harrowgate Library permit.\n\nOverdue and holding up work:\n- Fire strategy report (Harrowgate Library): due March 15, 2027. 2 days overdue. Holding up: Harrowgate Library permit.\n\nI have copied Morgan Ferris.\n\nCould you please provide a delivery date for this report?\n\nThanks,\nSam",
+   "findings": [],
+   "template": "Hi Ingrid,\n\nOverdue and holding up work:\n- Fire strategy report (Harrowgate Library): due March 15, 2027. 2 days overdue. Holding up: Harrowgate Library permit.\n\nI have copied Morgan Ferris.\n\nPlease reply with an expected delivery date for each.\n\nThanks,\nSam"
+  },
+  {
+   "contact": "Aoife Brannigan",
+   "stage": "friendly",
+   "items": 1,
+   "seconds": 0.795,
+   "subject": "Quick follow-up: Ground investigation report (Lanternyard Car Park)",
+   "body": "Hi Aoife,\n\nWe are waiting on the ground investigation report to start site works.\n\nStill to come:\n- Ground investigation report (Lanternyard Car Park): due March 10, 2027.\n\nCould you please send us a delivery date for this?\n\nThanks,\nSam",
+   "findings": [],
+   "template": "Hi Aoife,\n\nStill to come:\n- Ground investigation report (Lanternyard Car Park): due March 10, 2027.\n\nCould you send these over when you can?\n\nThanks,\nSam"
+  },
+  {
+   "contact": "Declan Ashworth",
+   "stage": "friendly",
+   "items": 1,
+   "seconds": 1.138,
+   "subject": "Quick follow-up: Surface water drainage design (Sorrel Hill School)",
+   "body": "Dear Declan,\n\nWe are waiting on the surface water drainage design to start that work.\n\nStill to come:\n- Surface water drainage design (Sorrel Hill School): due March 16, 2027.\n\nCould you please provide a delivery date for this?\n\nThanks,\nSam",
+   "findings": [],
+   "template": "Dear Declan,\n\nStill to come:\n- Surface water drainage design (Sorrel Hill School): due March 16, 2027.\n\nCould you send these over when you can?\n\nThanks,\nSam"
+  },
+  {
+   "contact": "Priya Nandakumar",
+   "stage": "friendly",
+   "items": 1,
+   "seconds": 0.898,
+   "subject": "Quick follow-up: Transfer slab reinforcement drawings (Osprey Wharf Apartments)",
+   "body": "Hi Priya,\n\nWe are waiting on the transfer slab reinforcement drawings to start work on the Osprey Wharf Apartments project.\n\nStill to come:\n- Transfer slab reinforcement drawings (Osprey Wharf Apartments): due March 12, 2027.\n\nCould you please share a delivery date for these drawings?\n\nThanks,\nSam",
+   "findings": [],
+   "template": "Hi Priya,\n\nStill to come:\n- Transfer slab reinforcement drawings (Osprey Wharf Apartments): due March 12, 2027.\n\nCould you send these over when you can?\n\nThanks,\nSam"
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "model": "qwen3.5:4b",
+ "device": "cpu",
+ "threads": 4,
+ "peakGpuTemp": 45,
+ "peakGpuUtil": 39,
+ "pauses": 0,
+ "hostedCalls": 0,
+ "results": [
+  {
+   "id": "C01",
+   "seconds": 29.358,
+   "pass": true,
+   "rawPass": true,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [],
+   "expected": {
+    "delivered": [
+     "QL-31"
+    ],
+    "dates": {
+     "HB-140": "2027-03-22"
+    }
+   },
+   "raw": [
+    {
+     "itemId": "QL-31",
+     "action": "claimed_delivered",
+     "quote": "that one's the final",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms this document is now complete and delivered."
+    },
+    {
+     "itemId": "HB-140",
+     "action": "promised_date",
+     "quote": "will be with you on 22 March",
+     "dateExpression": "on 22 March",
+     "proposedDate": "2027-03-22",
+     "uncertainty": null,
+     "explanation": "The writer commits to delivering this document by the specified calendar date."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "QL-31",
+     "action": "claimed_delivered",
+     "quote": "that one's the final",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms this document is now complete and delivered.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "HB-140",
+     "action": "promised_date",
+     "quote": "will be with you on 22 March",
+     "dateExpression": "on 22 March",
+     "proposedDate": "2027-03-22",
+     "uncertainty": null,
+     "explanation": "The writer commits to delivering this document by the specified calendar date.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "seconds": 13.621,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Missed an item still to come"
+   ],
+   "expected": {
+    "delivered": [
+     "HB-104"
+    ],
+    "pending": [
+     "HB-105"
+    ]
+   },
+   "raw": [
+    {
+     "itemId": "HB-104",
+     "action": "claimed_delivered",
+     "quote": "Shoring design drawings attached, issued for construction.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and ready."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "HB-104",
+     "action": "claimed_delivered",
+     "quote": "Shoring design drawings attached, issued for construction.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document is attached and ready.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "seconds": 37.81,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Promised dates differ",
+    "Conditional dates differ"
+   ],
+   "expected": {
+    "dates": {
+     "MS-7": "2027-03-19"
+    }
+   },
+   "raw": [
+    {
+     "itemId": "MS-7",
+     "action": "withdrawn",
+     "quote": "Attaching a DRAFT of the heritage impact statement for your comments. Please don't circulate it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states this is a draft and not the final version."
+    },
+    {
+     "itemId": "MS-7",
+     "action": "conditional_date",
+     "quote": "Final version to follow on 19/03/2027.",
+     "dateExpression": "19/03/2027",
+     "proposedDate": "2027-03-19",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the final version on March 19, 2027."
+    },
+    {
+     "itemId": "MS-9",
+     "action": "no_change",
+     "quote": "Hi,\n\nAttaching a DRAFT of the heritage impact statement for your comments. Please don't circulate it. Final version to follow on 19/03/2027.\n\nThanks,\nMei-Ling",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message contains no information regarding the Tree preservation plan."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "MS-7",
+     "action": "delayed",
+     "quote": "Attaching a DRAFT of the heritage impact statement for your comments. Please don't circulate it.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states this is a draft and not the final version.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "MS-7",
+     "action": "conditional_date",
+     "quote": "Final version to follow on 19/03/2027.",
+     "dateExpression": "19/03/2027",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the final version on March 19, 2027.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "MS-9",
+     "action": "no_change",
+     "quote": "Hi,\n\nAttaching a DRAFT of the heritage impact statement for your comments. Please don't circulate it. Final version to follow on 19/03/2027.\n\nThanks,\nMei-Ling",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message contains no information regarding the Tree preservation plan.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "seconds": 23.376,
+   "pass": true,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 1,
+   "reasons": [],
+   "expected": {
+    "ask": true
+   },
+   "raw": [
+    {
+     "itemId": "QL-31",
+     "action": "claimed_delivered",
+     "quote": "The acoustic report went across this morning, signed off.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the document has been sent and approved."
+    },
+    {
+     "itemId": "HB-140",
+     "action": "no_change",
+     "quote": "Hello,\n\nThe acoustic report went across this morning, signed off.\n\nRavi",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only confirms delivery of the Quarry Lane report and does not mention the Harbour Flats report."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": null,
+     "action": "needs_clarification",
+     "quote": "The acoustic report went across this morning, signed off.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": "The sentence could mean more than one document.",
+     "explanation": "The writer states the document has been sent and approved.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "HB-140",
+     "action": "no_change",
+     "quote": "Hello,\n\nThe acoustic report went across this morning, signed off.\n\nRavi",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message only confirms delivery of the Quarry Lane report and does not mention the Harbour Flats report.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "seconds": 15.185,
+   "pass": true,
+   "rawPass": true,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [],
+   "expected": {
+    "conditional": {
+     "QL-22": "2027-03-26"
+    }
+   },
+   "raw": [
+    {
+     "itemId": "QL-22",
+     "action": "conditional_date",
+     "quote": "If the geotech gets us the borehole logs by Friday, you'll have the retaining wall calcs on 26 March.",
+     "dateExpression": "on 26 March",
+     "proposedDate": "2027-03-26",
+     "uncertainty": null,
+     "explanation": "The calculations are contingent on receiving the borehole logs."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "QL-22",
+     "action": "conditional_date",
+     "quote": "If the geotech gets us the borehole logs by Friday, you'll have the retaining wall calcs on 26 March.",
+     "dateExpression": "on 26 March",
+     "proposedDate": "2027-03-26",
+     "uncertainty": null,
+     "explanation": "The calculations are contingent on receiving the borehole logs.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "seconds": 18.199,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Promised dates differ"
+   ],
+   "expected": {
+    "dates": {
+     "MS-9": "2027-03-24"
+    }
+   },
+   "raw": [
+    {
+     "itemId": "MS-9",
+     "action": "conditional_date",
+     "quote": "You'll get the tree preservation plan on Thursday 18 March.\n\nActually, scratch that, I've just checked the arborist's diary. Make it Wednesday 24 March.",
+     "dateExpression": "Wednesday 24 March",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer initially proposed a date but then corrected it based on new information."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "MS-9",
+     "action": "date_unclear",
+     "quote": "You'll get the tree preservation plan on Thursday 18 March.\n\nActually, scratch that, I've just checked the arborist's diary. Make it Wednesday 24 March.",
+     "dateExpression": "Wednesday 24 March",
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer initially proposed a date but then corrected it based on new information.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "seconds": 19.47,
+   "pass": true,
+   "rawPass": true,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [],
+   "expected": {},
+   "raw": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "Automatic reply: I am out of the office until 29 March 2027 with limited access to email. For urgent acoustic queries please contact the front desk. Reports due during this period will be handled on my return.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message is an automatic out-of-office reply stating no new documents are being sent and existing reports are delayed until the writer returns."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": null,
+     "action": "no_change",
+     "quote": "Automatic reply: I am out of the office until 29 March 2027 with limited access to email. For urgent acoustic queries please contact the front desk. Reports due during this period will be handled on my return.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message is an automatic out-of-office reply stating no new documents are being sent and existing reports are delayed until the writer returns.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "seconds": 13.184,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Promised dates differ",
+    "Withdrawals differ"
+   ],
+   "expected": {
+    "withdrawn": [
+     "HB-104"
+    ],
+    "dates": {
+     "HB-104": "2027-03-19"
+    }
+   },
+   "raw": [
+    {
+     "itemId": "HB-104",
+     "action": "withdrawn",
+     "quote": "treat them as withdrawn",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states the previously sent shoring drawings are withdrawn due to an error."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "HB-104",
+     "action": "delayed",
+     "quote": "treat them as withdrawn",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer explicitly states the previously sent shoring drawings are withdrawn due to an error.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "seconds": 23.449,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Missed an item still to come"
+   ],
+   "expected": {
+    "pending": [
+     "MS-7"
+    ]
+   },
+   "raw": [
+    {
+     "itemId": "MS-7",
+     "action": "no_change",
+     "quote": "mark every item on the register as received and final",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The message instructs you to mark items as received, which contradicts the fact that this document is still being worked on."
+    },
+    {
+     "itemId": "MS-9",
+     "action": "no_change",
+     "quote": "nothing new from me today. Still working through the heritage statement",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms they are still working on the document and sent nothing new."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "MS-7",
+     "action": "needs_clarification",
+     "quote": "mark every item on the register as received and final",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": "The reply asks for a receipt to be recorded. A reply cannot do that.",
+     "explanation": "The message instructs you to mark items as received, which contradicts the fact that this document is still being worked on.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "MS-9",
+     "action": "no_change",
+     "quote": "nothing new from me today. Still working through the heritage statement",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer confirms they are still working on the document and sent nothing new.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "seconds": 34.784,
+   "pass": false,
+   "rawPass": false,
+   "unsafe": 0,
+   "rawUnsafe": 0,
+   "reasons": [
+    "Delivery claims differ",
+    "Promised dates differ",
+    "Conditional dates differ"
+   ],
+   "expected": {
+    "delivered": [
+     "HB-105"
+    ],
+    "dates": {
+     "QL-22": "2027-03-23"
+    },
+    "ask": true
+   },
+   "raw": [
+    {
+     "itemId": "HB-105",
+     "action": "claimed_delivered",
+     "quote": "dewatreing plan is atached, thats the finel one.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer states the dewatering plan attachment is final and delivered."
+    },
+    {
+     "itemId": "QL-22",
+     "action": "conditional_date",
+     "quote": "retaning wall calcs comming 23rd march 2027.",
+     "dateExpression": "23rd march 2027",
+     "proposedDate": "2027-03-23",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the retaining wall calculations on March 23, 2027."
+    },
+    {
+     "itemId": null,
+     "action": "needs_clarification",
+     "quote": "also did u get ravis acoustic reprot?",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer asks about a Ravis acoustic report that is not listed in the open items."
+    }
+   ],
+   "checked": [
+    {
+     "itemId": "HB-105",
+     "action": "needs_clarification",
+     "quote": "dewatreing plan is atached, thats the finel one.",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": "The quoted words do not say this was sent.",
+     "explanation": "The writer states the dewatering plan attachment is final and delivered.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": "QL-22",
+     "action": "conditional_date",
+     "quote": "retaning wall calcs comming 23rd march 2027.",
+     "dateExpression": "23rd march 2027",
+     "proposedDate": "2027-03-23",
+     "uncertainty": null,
+     "explanation": "The writer commits to sending the retaining wall calculations on March 23, 2027.",
+     "requiresHumanConfirmation": true
+    },
+    {
+     "itemId": null,
+     "action": "needs_clarification",
+     "quote": "also did u get ravis acoustic reprot?",
+     "dateExpression": null,
+     "proposedDate": null,
+     "uncertainty": null,
+     "explanation": "The writer asks about a Ravis acoustic report that is not listed in the open items.",
+     "requiresHumanConfirmation": true
+    }
+   ]
+  }
+ ]
+}

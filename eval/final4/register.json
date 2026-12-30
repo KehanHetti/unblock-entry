@@ -1,0 +1,236 @@
+{
+ "today": "2027-03-10",
+ "items": [
+  {
+   "id": "THR~14.a",
+   "contact": "Yevgenia Thrussell",
+   "project": "Calloway Ferry Terminal",
+   "title": "Pile capacity memo",
+   "due": "2027-03-12"
+  },
+  {
+   "id": "THR~14.b",
+   "contact": "Yevgenia Thrussell",
+   "project": "Calloway Ferry Terminal",
+   "title": "Pile driving criteria",
+   "due": "2027-03-17"
+  },
+  {
+   "id": "THR~22.a",
+   "contact": "Yevgenia Thrussell",
+   "project": "Pemmican Ridge School",
+   "title": "Geotechnical addendum",
+   "due": "2027-03-19"
+  },
+  {
+   "id": "THR~22.c",
+   "contact": "Yevgenia Thrussell",
+   "project": "Pemmican Ridge School",
+   "title": "Slab subgrade recommendations",
+   "due": "2027-03-26"
+  },
+  {
+   "id": "OV/031-K",
+   "contact": "Oisin Vantongeren",
+   "project": "Osterhaut Cold Storage",
+   "title": "Ammonia detection layout",
+   "due": "2027-03-11"
+  },
+  {
+   "id": "OV/032-K",
+   "contact": "Oisin Vantongeren",
+   "project": "Osterhaut Cold Storage",
+   "title": "Ventilation calculations",
+   "due": "2027-03-15"
+  },
+  {
+   "id": "OV/047-M",
+   "contact": "Oisin Vantongeren",
+   "project": "Marrowstone Clinic",
+   "title": "Ventilation schedule",
+   "due": "2027-03-22"
+  },
+  {
+   "id": "nk.PEM.7",
+   "contact": "Perpetua Nakashole",
+   "project": "Pemmican Ridge School",
+   "title": "Door hardware schedule",
+   "due": "2027-03-09"
+  },
+  {
+   "id": "nk.PEM.9",
+   "contact": "Perpetua Nakashole",
+   "project": "Pemmican Ridge School",
+   "title": "Door and frame schedule",
+   "due": "2027-03-16"
+  },
+  {
+   "id": "nk.TIN.2",
+   "contact": "Perpetua Nakashole",
+   "project": "Tinderbox Arts Centre",
+   "title": "Acoustic separation details",
+   "due": "2027-03-18"
+  },
+  {
+   "id": "nk.TIN.5",
+   "contact": "Perpetua Nakashole",
+   "project": "Tinderbox Arts Centre",
+   "title": "Ceiling finish plan",
+   "due": "2027-03-24"
+  },
+  {
+   "id": "QBY#808",
+   "contact": "Dashiell Quibray",
+   "project": "Velasquez Court Housing",
+   "title": "Stormwater management report",
+   "due": "2027-03-12"
+  },
+  {
+   "id": "QBY#811",
+   "contact": "Dashiell Quibray",
+   "project": "Velasquez Court Housing",
+   "title": "Grading plan",
+   "due": "2027-03-19"
+  },
+  {
+   "id": "QBY#903",
+   "contact": "Dashiell Quibray",
+   "project": "Calloway Ferry Terminal",
+   "title": "Outfall permit drawings",
+   "due": "2027-03-29"
+  },
+  {
+   "id": "V-Lm-55",
+   "contact": "Ilinca Vorobchievici",
+   "project": "Tinderbox Arts Centre",
+   "title": "Theatre lighting load summary",
+   "due": "2027-03-10"
+  },
+  {
+   "id": "V-Lm-58",
+   "contact": "Ilinca Vorobchievici",
+   "project": "Tinderbox Arts Centre",
+   "title": "Emergency lighting layout",
+   "due": "2027-03-17"
+  },
+  {
+   "id": "V-Rz-12",
+   "contact": "Ilinca Vorobchievici",
+   "project": "Marrowstone Clinic",
+   "title": "Emergency power riser diagram",
+   "due": "2027-03-23"
+  },
+  {
+   "id": "TOF 6/A",
+   "contact": "Tamsyn Ogunleye-Frost",
+   "project": "Marrowstone Clinic",
+   "title": "Infection control wall types",
+   "due": "2027-03-15"
+  },
+  {
+   "id": "TOF 6/B",
+   "contact": "Tamsyn Ogunleye-Frost",
+   "project": "Marrowstone Clinic",
+   "title": "Millwork elevations",
+   "due": "2027-03-25"
+  },
+  {
+   "id": "BSR=401",
+   "contact": "Bartholomew Szeto-Rankine",
+   "project": "Calloway Ferry Terminal",
+   "title": "Curtain wall shop drawing review",
+   "due": "2027-03-08"
+  },
+  {
+   "id": "BSR=402",
+   "contact": "Bartholomew Szeto-Rankine",
+   "project": "Calloway Ferry Terminal",
+   "title": "Skylight shop drawing review",
+   "due": "2027-03-16"
+  },
+  {
+   "id": "BSR=517",
+   "contact": "Bartholomew Szeto-Rankine",
+   "project": "Velasquez Court Housing",
+   "title": "Window schedule",
+   "due": "2027-03-22"
+  },
+  {
+   "id": "BSR=519",
+   "contact": "Bartholomew Szeto-Rankine",
+   "project": "Velasquez Court Housing",
+   "title": "Cladding mock-up report",
+   "due": "2027-04-02"
+  },
+  {
+   "id": "FRY-0c3",
+   "contact": "Nkosana Ferreyra",
+   "project": "Osterhaut Cold Storage",
+   "title": "Insulated panel fire test data",
+   "due": "2027-03-12"
+  },
+  {
+   "id": "FRY-0c4",
+   "contact": "Nkosana Ferreyra",
+   "project": "Osterhaut Cold Storage",
+   "title": "Fire separation drawings",
+   "due": "2027-03-18"
+  },
+  {
+   "id": "FRY-1a9",
+   "contact": "Nkosana Ferreyra",
+   "project": "Tinderbox Arts Centre",
+   "title": "Exit capacity analysis",
+   "due": "2027-03-26"
+  },
+  {
+   "id": "HA:93/2",
+   "contact": "Hollis Amundsgaard",
+   "project": "Pemmican Ridge School",
+   "title": "Commissioning plan",
+   "due": "2027-03-19"
+  },
+  {
+   "id": "HA:93/5",
+   "contact": "Hollis Amundsgaard",
+   "project": "Pemmican Ridge School",
+   "title": "Controls sequence of operations",
+   "due": "2027-03-30"
+  },
+  {
+   "id": "HA:104/1",
+   "contact": "Hollis Amundsgaard",
+   "project": "Velasquez Court Housing",
+   "title": "Energy model update",
+   "due": "2027-03-15"
+  },
+  {
+   "id": "ZB.q17",
+   "contact": "Zulfiya Brannock",
+   "project": "Marrowstone Clinic",
+   "title": "Medical gas riser drawings",
+   "due": "2027-03-11"
+  },
+  {
+   "id": "ZB.q18",
+   "contact": "Zulfiya Brannock",
+   "project": "Marrowstone Clinic",
+   "title": "Medical gas specification",
+   "due": "2027-03-18"
+  },
+  {
+   "id": "ZB.r04",
+   "contact": "Zulfiya Brannock",
+   "project": "Osterhaut Cold Storage",
+   "title": "Floor drain details",
+   "due": "2027-03-24"
+  },
+  {
+   "id": "ZB.r06",
+   "contact": "Zulfiya Brannock",
+   "project": "Osterhaut Cold Storage",
+   "title": "Domestic water sizing",
+   "due": "2027-04-01"
+  }
+ ]
+}

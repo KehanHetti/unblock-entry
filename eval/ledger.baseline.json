@@ -1,0 +1,1196 @@
+{
+ "totals": {
+  "cases": 152,
+  "exact": 95,
+  "wanted": 172,
+  "right": 104,
+  "wrong": 39,
+  "deliveries": 68,
+  "delivered": 46,
+  "falseDeliveries": 0,
+  "dates": 44,
+  "dated": 17,
+  "multi": 50,
+  "multiExact": 18,
+  "askWanted": 39,
+  "asked": 37
+ },
+ "rows": {
+  "unseen/C01": {
+   "pass": true,
+   "ok": [
+    "QL-31 delivered",
+    "HB-140 date 2027-03-22"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C02": {
+   "pass": true,
+   "ok": [
+    "HB-104 delivered",
+    "HB-105 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C03": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "MS-7 conditional 2027-03-19"
+   ],
+   "asked": false
+  },
+  "unseen/C04": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "unseen/C05": {
+   "pass": true,
+   "ok": [
+    "QL-22 conditional 2027-03-26"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C06": {
+   "pass": true,
+   "ok": [
+    "MS-9 date 2027-03-24"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C07": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C08": {
+   "pass": false,
+   "ok": [
+    "HB-104 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C09": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "unseen/C10": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "QL-22 conditional 2027-03-23"
+   ],
+   "asked": true
+  },
+  "blind2/B2-01": {
+   "pass": true,
+   "ok": [
+    "KV-S-114 delivered",
+    "KV-S-117 date 2027-03-23"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-02": {
+   "pass": false,
+   "ok": [
+    "KV-S-203 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-03": {
+   "pass": false,
+   "ok": [
+    "KV-S-203 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-04": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "KV-S-114 withdrawn",
+    "KV-S-117 conditional 2027-03-22"
+   ],
+   "asked": false
+  },
+  "blind2/B2-05": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "KV-S-114 pending"
+   ],
+   "asked": true
+  },
+  "blind2/B2-06": {
+   "pass": false,
+   "ok": [
+    "FLX/M/031 delivered"
+   ],
+   "bad": [
+    "FLX/M/032 conditional 2027-03-26"
+   ],
+   "asked": false
+  },
+  "blind2/B2-07": {
+   "pass": false,
+   "ok": [
+    "FLX/M/040 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-08": {
+   "pass": true,
+   "ok": [
+    "FLX/M/040 conditional 2027-03-24"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-09": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "FLX/M/032 conditional 2027-03-29"
+   ],
+   "asked": false
+  },
+  "blind2/B2-10": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "blind2/B2-11": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-12": {
+   "pass": true,
+   "ok": [
+    "EMB-07 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-13": {
+   "pass": false,
+   "ok": [
+    "EMB-12 pending"
+   ],
+   "bad": [
+    "EMB-15 conditional 2027-04-09"
+   ],
+   "asked": false
+  },
+  "blind2/B2-14": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "EMB-15 conditional 2027-04-08"
+   ],
+   "asked": false
+  },
+  "blind2/B2-15": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-16": {
+   "pass": true,
+   "ok": [
+    "CDR.2204 delivered",
+    "CDR.2201 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-17": {
+   "pass": false,
+   "ok": [
+    "CDR.2201 delivered"
+   ],
+   "bad": [
+    "CDR.3107 conditional 2027-03-30"
+   ],
+   "asked": false
+  },
+  "blind2/B2-18": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-19": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "blind2/B2-20": {
+   "pass": true,
+   "ok": [
+    "CDR.3107 date 2027-04-06"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-21": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "A-SH-118 conditional 2027-03-25"
+   ],
+   "asked": false
+  },
+  "blind2/B2-22": {
+   "pass": true,
+   "ok": [
+    "A-HL-450 delivered",
+    "A-HL-452 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-23": {
+   "pass": true,
+   "ok": [
+    "A-OW-305 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-24": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-25": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "A-SH-118 conditional 2027-03-24"
+   ],
+   "asked": false
+  },
+  "blind2/B2-26": {
+   "pass": false,
+   "ok": [
+    "QE#88 delivered",
+    "QE#91 pending"
+   ],
+   "bad": [
+    "QE#95 conditional null"
+   ],
+   "asked": false
+  },
+  "blind2/B2-27": {
+   "pass": true,
+   "ok": [
+    "QE#91 conditional 2027-03-31"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-28": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "blind2/B2-29": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-30": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "QE#95 conditional 2027-04-02"
+   ],
+   "asked": false
+  },
+  "blind2/B2-31": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-32": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-33": {
+   "pass": false,
+   "ok": [
+    "TBG-R02 date 2027-03-22"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-34": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-35": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-36": {
+   "pass": false,
+   "ok": [
+    "HUSH-22 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-37": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "blind2/B2-38": {
+   "pass": false,
+   "ok": [
+    "HUSH-23 delivered",
+    "HUSH-22 pending"
+   ],
+   "bad": [
+    "HUSH-19 conditional 2027-03-29"
+   ],
+   "asked": false
+  },
+  "blind2/B2-39": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "blind2/B2-40": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "HUSH-19 conditional 2027-03-26"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/01": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered"
+   ],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/02": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/03": {
+   "pass": true,
+   "ok": [
+    "OI-004 date 2027-01-06"
+   ],
+   "bad": [
+    "OI-003 pending"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/04": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "2026-12-30T04-19-36-711Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "OI-003 pending"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/08": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [
+    "OI-004 pending"
+   ],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/10": {
+   "pass": true,
+   "ok": [
+    "OI-005 pending",
+    "OI-006 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/11": {
+   "pass": true,
+   "ok": [
+    "OI-012 delivered",
+    "OI-011 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "2026-12-30T04-19-36-711Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "2026-12-30T04-19-36-711Z.json/14": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/15": {
+   "pass": true,
+   "ok": [
+    "OI-003 date 2027-01-04",
+    "OI-004 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "2026-12-30T04-19-36-711Z.json/A": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered",
+    "OI-002 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "2026-12-30T04-19-36-711Z.json/B": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered",
+    "OI-001 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/01": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/02": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/03": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-003 date 2027-01-06"
+   ],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/04": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": true
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "OI-003 pending"
+   ],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/08": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/10": {
+   "pass": false,
+   "ok": [
+    "OI-005 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/11": {
+   "pass": false,
+   "ok": [
+    "OI-011 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/14": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/15": {
+   "pass": false,
+   "ok": [
+    "OI-003 date 2027-01-04"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/A": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/phi4-mini-2026-12-30T04-38-36-275Z.json/B": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/01": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered"
+   ],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/02": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/03": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/04": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/08": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/10": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/11": {
+   "pass": false,
+   "ok": [
+    "OI-012 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/14": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/15": {
+   "pass": false,
+   "ok": [
+    "OI-004 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/A": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered",
+    "OI-002 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-4b-2026-12-30T04-34-02-386Z.json/B": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered",
+    "OI-001 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/01": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered"
+   ],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/02": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/03": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-003 pending",
+    "OI-004 conditional 2027-01-06"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/04": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": true
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/08": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/10": {
+   "pass": false,
+   "ok": [
+    "OI-006 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/11": {
+   "pass": false,
+   "ok": [
+    "OI-012 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/14": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/15": {
+   "pass": false,
+   "ok": [
+    "OI-004 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/A": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered",
+    "OI-002 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3-8b-2026-12-30T04-36-40-043Z.json/B": {
+   "pass": false,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/01": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered"
+   ],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/02": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/03": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/04": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/08": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/10": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/11": {
+   "pass": false,
+   "ok": [
+    "OI-011 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/14": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/15": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-003 conditional 2027-01-04"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/A": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered",
+    "OI-002 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-32-50-401Z.json/B": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered",
+    "OI-001 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/01": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered"
+   ],
+   "bad": [
+    "OI-002 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/02": {
+   "pass": false,
+   "ok": [],
+   "bad": [
+    "OI-001 pending"
+   ],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/03": {
+   "pass": false,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/04": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/05": {
+   "pass": true,
+   "ok": [
+    "OI-004 conditional 2027-01-08"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/06": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/07": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/08": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/09": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/10": {
+   "pass": false,
+   "ok": [
+    "OI-006 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/11": {
+   "pass": true,
+   "ok": [
+    "OI-012 delivered",
+    "OI-011 pending"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/12": {
+   "pass": true,
+   "ok": [
+    "OI-004 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/13": {
+   "pass": true,
+   "ok": [],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/14": {
+   "pass": true,
+   "ok": [
+    "OI-002 withdrawn"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/15": {
+   "pass": false,
+   "ok": [
+    "OI-004 delivered"
+   ],
+   "bad": [],
+   "asked": false
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/A": {
+   "pass": true,
+   "ok": [
+    "OI-001 delivered",
+    "OI-002 pending"
+   ],
+   "bad": [],
+   "asked": true
+  },
+  "models-local/qwen3.5-4b-2026-12-30T04-39-24-744Z.json/B": {
+   "pass": true,
+   "ok": [
+    "OI-002 delivered",
+    "OI-001 pending"
+   ],
+   "bad": [],
+   "asked": true
+  }
+ }
+}

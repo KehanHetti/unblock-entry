@@ -1,0 +1,180 @@
+{
+  "today": "2027-03-17",
+  "items": [
+    {
+      "id": "KV-S-114",
+      "contact": "Priya Nandakumar",
+      "project": "Harrowgate Library",
+      "title": "Roof steelwork connection calculations",
+      "due": "2027-03-19"
+    },
+    {
+      "id": "KV-S-117",
+      "contact": "Priya Nandakumar",
+      "project": "Harrowgate Library",
+      "title": "Roof steelwork general arrangement",
+      "due": "2027-03-24"
+    },
+    {
+      "id": "KV-S-203",
+      "contact": "Priya Nandakumar",
+      "project": "Osprey Wharf Apartments",
+      "title": "Transfer slab reinforcement drawings",
+      "due": "2027-03-12"
+    },
+    {
+      "id": "KV-S-209",
+      "contact": "Priya Nandakumar",
+      "project": "Osprey Wharf Apartments",
+      "title": "Balcony fixing calculations",
+      "due": "2027-03-31"
+    },
+    {
+      "id": "FLX/M/031",
+      "contact": "Tom Okereke",
+      "project": "Bellamy Road Clinic",
+      "title": "Ventilation ductwork layout Level 1",
+      "due": "2027-03-18"
+    },
+    {
+      "id": "FLX/M/032",
+      "contact": "Tom Okereke",
+      "project": "Bellamy Road Clinic",
+      "title": "Ventilation ductwork layout Level 2",
+      "due": "2027-03-25"
+    },
+    {
+      "id": "FLX/M/040",
+      "contact": "Tom Okereke",
+      "project": "Sorrel Hill School",
+      "title": "Plant room schematic",
+      "due": "2027-03-22"
+    },
+    {
+      "id": "EMB-07",
+      "contact": "Ingrid Vasquez-Holm",
+      "project": "Harrowgate Library",
+      "title": "Fire strategy report",
+      "due": "2027-03-15"
+    },
+    {
+      "id": "EMB-12",
+      "contact": "Ingrid Vasquez-Holm",
+      "project": "Osprey Wharf Apartments",
+      "title": "Fire door schedule",
+      "due": "2027-03-26"
+    },
+    {
+      "id": "EMB-15",
+      "contact": "Ingrid Vasquez-Holm",
+      "project": "Bellamy Road Clinic",
+      "title": "Fire stopping details",
+      "due": "2027-04-02"
+    },
+    {
+      "id": "CDR.2201",
+      "contact": "Declan Ashworth",
+      "project": "Sorrel Hill School",
+      "title": "Surface water drainage design",
+      "due": "2027-03-16"
+    },
+    {
+      "id": "CDR.2204",
+      "contact": "Declan Ashworth",
+      "project": "Sorrel Hill School",
+      "title": "Foul drainage long sections",
+      "due": "2027-03-23"
+    },
+    {
+      "id": "CDR.3107",
+      "contact": "Declan Ashworth",
+      "project": "Lanternyard Car Park",
+      "title": "Kerb and paving setting-out drawing",
+      "due": "2027-03-29"
+    },
+    {
+      "id": "A-HL-450",
+      "contact": "Mei-Lin Thorburn",
+      "project": "Harrowgate Library",
+      "title": "Window schedule",
+      "due": "2027-03-17"
+    },
+    {
+      "id": "A-HL-452",
+      "contact": "Mei-Lin Thorburn",
+      "project": "Harrowgate Library",
+      "title": "External door schedule",
+      "due": "2027-03-24"
+    },
+    {
+      "id": "A-SH-118",
+      "contact": "Mei-Lin Thorburn",
+      "project": "Sorrel Hill School",
+      "title": "Classroom ceiling plans",
+      "due": "2027-03-19"
+    },
+    {
+      "id": "A-OW-305",
+      "contact": "Mei-Lin Thorburn",
+      "project": "Osprey Wharf Apartments",
+      "title": "Cladding setting-out elevations",
+      "due": "2027-04-07"
+    },
+    {
+      "id": "QE#88",
+      "contact": "Rafael Quist",
+      "project": "Lanternyard Car Park",
+      "title": "Lighting layout",
+      "due": "2027-03-19"
+    },
+    {
+      "id": "QE#91",
+      "contact": "Rafael Quist",
+      "project": "Lanternyard Car Park",
+      "title": "EV charger load assessment",
+      "due": "2027-03-26"
+    },
+    {
+      "id": "QE#95",
+      "contact": "Rafael Quist",
+      "project": "Bellamy Road Clinic",
+      "title": "Small power layout",
+      "due": "2027-03-30"
+    },
+    {
+      "id": "TBG-R01",
+      "contact": "Aoife Brannigan",
+      "project": "Lanternyard Car Park",
+      "title": "Ground investigation report",
+      "due": "2027-03-10"
+    },
+    {
+      "id": "TBG-R02",
+      "contact": "Aoife Brannigan",
+      "project": "Osprey Wharf Apartments",
+      "title": "Piling risk assessment",
+      "due": "2027-03-22"
+    },
+    {
+      "id": "HUSH-19",
+      "contact": "Sam Iwu",
+      "project": "Sorrel Hill School",
+      "title": "Classroom acoustic assessment",
+      "due": "2027-03-25"
+    },
+    {
+      "id": "HUSH-22",
+      "contact": "Sam Iwu",
+      "project": "Bellamy Road Clinic",
+      "title": "Consulting room sound insulation report",
+      "due": "2027-03-19"
+    },
+    {
+      "id": "HUSH-23",
+      "contact": "Sam Iwu",
+      "project": "Osprey Wharf Apartments",
+      "title": "Plant noise assessment",
+      "due": "2027-04-01"
+    }
+  ]
+}
