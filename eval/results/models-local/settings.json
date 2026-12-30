@@ -1,0 +1,6 @@
+{
+  "engine": "Ollama 0.40.26",
+  "hardware": "RTX 3060 12 GB, Ryzen 7 5800X (8 cores), 32 GB RAM, Windows 11",
+  "options": { "temperature": 0.2, "num_thread": 4, "num_ctx": 4096, "num_predict": 1200, "think": false, "concurrency": 1 },
+  "note": "Each run file in this folder records its model, prompt version and time. All use these settings."
+}

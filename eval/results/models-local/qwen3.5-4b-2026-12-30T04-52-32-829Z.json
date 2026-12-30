@@ -1,0 +1,160 @@
+[
+  {
+    "runId": "2026-12-30T04:52:32.829Z",
+    "testId": "Bianca Rossi",
+    "kind": "draft",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "promptVersion": "draft-6",
+    "expected": {
+      "items": [
+        "OI-031"
+      ],
+      "stage": "friendly"
+    },
+    "actual": {
+      "draft": {
+        "subject": "Quick follow-up: Offer to connect (Project Alder)",
+        "body": "Dear Bianca,\n\nWe are waiting on the offer to connect to kick off construction.\n\nStill to come:\n- Offer to connect (Project Alder): due December 19, 2026.\n\nCould you please provide a delivery date for this?\n\nThanks,\nReid",
+        "itemIds": [
+          "OI-031"
+        ]
+      },
+      "modelOutput": {
+        "opening": "We are waiting on the offer to connect to kick off construction.",
+        "closing": "Could you please provide a delivery date for this?",
+        "notes": []
+      },
+      "findings": [],
+      "timing": {
+        "ms": 5811,
+        "promptTokens": 662,
+        "completionTokens": 45
+      }
+    },
+    "passed": true,
+    "retries": 0,
+    "humanReview": "not reviewed"
+  },
+  {
+    "runId": "2026-12-30T04:52:32.829Z",
+    "testId": "Colette Baird",
+    "kind": "draft",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "promptVersion": "draft-6",
+    "expected": {
+      "items": [
+        "OI-024",
+        "OI-025"
+      ],
+      "stage": "firm"
+    },
+    "actual": {
+      "draft": {
+        "subject": "Date needed: 2 items, Project Alder, Project Birch",
+        "body": "Dear Colette,\n\nWe are waiting on the consolidated 2nd submission comments for Project Alder, which is holding up the site plan resubmission.\n\nNow overdue:\n- Consolidated 2nd submission comments (Project Alder): due December 16, 2026. 13 days overdue.\n- Confirmation of public meeting date (Project Birch): due December 22, 2026. 7 days overdue.\n\nCould you please provide a delivery date for both items?\n\nThanks,\nDana",
+        "itemIds": [
+          "OI-024",
+          "OI-025"
+        ]
+      },
+      "modelOutput": {
+        "opening": "We are waiting on the consolidated 2nd submission comments for Project Alder, which is holding up the site plan resubmission.",
+        "closing": "Could you please provide a delivery date for both items?",
+        "notes": []
+      },
+      "findings": [],
+      "timing": {
+        "ms": 1108,
+        "promptTokens": 726,
+        "completionTokens": 60
+      }
+    },
+    "passed": true,
+    "retries": 0,
+    "humanReview": "not reviewed"
+  },
+  {
+    "runId": "2026-12-30T04:52:32.829Z",
+    "testId": "Avery Stone",
+    "kind": "draft",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "promptVersion": "draft-6",
+    "expected": {
+      "items": [
+        "OI-001",
+        "OI-002",
+        "OI-003",
+        "OI-004"
+      ],
+      "stage": "escalate"
+    },
+    "actual": {
+      "draft": {
+        "subject": "Escalation: 4 items, Project Alder, Project Birch, Project Cedar",
+        "body": "Hi Avery,\n\nWe are waiting on the site plan resubmission to move forward with Project Alder, and this is holding up the revised grading plan.\n\nOverdue and holding up work:\n- Response to Town engineering comments, 2nd submission (stormwater) (Project Alder): due December 7, 2026. 22 days overdue. Promised for December 18, 2026, not yet received. Holding up: Site plan resubmission.\n- Revised grading plan, sheet C-201 (Project Alder): due December 15, 2026. 14 days overdue.\n- Servicing brief update (Project Birch): due December 22, 2026. 7 days overdue.\n- Fee proposal for detailed design (Project Cedar): due December 24, 2026. 5 days overdue.\n\nI have copied Renee Okafor.\n\nCould you please provide a firm delivery date for both the stormwater response and the revised grading plan?\n\nThanks,\nDana",
+        "itemIds": [
+          "OI-001",
+          "OI-002",
+          "OI-003",
+          "OI-004"
+        ]
+      },
+      "modelOutput": {
+        "opening": "We are waiting on the site plan resubmission to move forward with Project Alder, and this is holding up the revised grading plan.",
+        "closing": "Could you please provide a firm delivery date for both the stormwater response and the revised grading plan?",
+        "notes": []
+      },
+      "findings": [],
+      "timing": {
+        "ms": 1250,
+        "promptTokens": 892,
+        "completionTokens": 70
+      }
+    },
+    "passed": true,
+    "retries": 0,
+    "humanReview": "not reviewed"
+  },
+  {
+    "runId": "2026-12-30T04:52:32.829Z",
+    "testId": "Omar Haddad",
+    "kind": "draft",
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "promptVersion": "draft-6",
+    "expected": {
+      "items": [
+        "OI-011",
+        "OI-012"
+      ],
+      "stage": "escalate"
+    },
+    "actual": {
+      "draft": {
+        "subject": "Date needed: 2 items, Project Birch, Project Cedar",
+        "body": "Hi Omar,\n\nWe are waiting on the final traffic impact study for Project Birch, which is holding up the zoning amendment submission.\n\nNow overdue:\n- Traffic impact study, final (Project Birch): due December 1, 2026. 28 days overdue. Holding up: Zoning amendment submission.\n- Response to Town transportation comments (Project Cedar): due December 23, 2026. 6 days overdue.\n\nCould you please provide a delivery date for both items?\n\nThanks,\nDana",
+        "itemIds": [
+          "OI-011",
+          "OI-012"
+        ]
+      },
+      "modelOutput": {
+        "opening": "We are waiting on the final traffic impact study for Project Birch, which is holding up the zoning amendment submission.",
+        "closing": "Could you please provide a delivery date for both items?",
+        "notes": []
+      },
+      "findings": [],
+      "timing": {
+        "ms": 930,
+        "promptTokens": 724,
+        "completionTokens": 55
+      }
+    },
+    "passed": true,
+    "retries": 0,
+    "humanReview": "not reviewed"
+  }
+]
